@@ -1,5 +1,17 @@
 {
   "JPMorgan Chase": {
+    "210811268": {
+      "title": "Relationship Banker- Basking Ridge, NJ, Middlesex Somerset Market",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811268",
+      "location": "Basking Ridge, NJ, United States",
+      "country_code": "US"
+    },
+    "210812649": {
+      "title": "Associate Relationship Banker- South Jordan The District - South Jordan, Ut",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812649",
+      "location": "South Jordan, UT, United States",
+      "country_code": "US"
+    },
     "210744211": {
       "title": "Lead Software Engineer - Senior Java Full Stack Developer",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210744211",
@@ -396,12 +408,6 @@
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
-    "210808884": {
-      "title": "Operational Risk Capital and Stress Testing Lead",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808884",
-      "location": "LONDON, United Kingdom",
-      "country_code": "GB"
-    },
     "210809047": {
       "title": "Sr Lead Software Engineer - Backend",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809047",
@@ -562,12 +568,6 @@
       "title": "Relationship Banker- Westheimer and Eldridge- Houston ,TX",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811060",
       "location": "Houston, TX, United States",
-      "country_code": "US"
-    },
-    "210811217": {
-      "title": "Associate Banker - Floating (40 Hours), Central Park West",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811217",
-      "location": "New York, NY, United States",
       "country_code": "US"
     },
     "210811255": {
@@ -953,12 +953,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790682",
       "location": "Houston, TX, United States",
       "country_code": "US"
-    },
-    "210793381": {
-      "title": "Software Engineer III - Data Engineer",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793381",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
     },
     "210796537": {
       "title": "Lead Security Engineer",
@@ -1715,12 +1709,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809981",
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
-    },
-    "210810006": {
-      "title": "Copywriter-Senior Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810006",
-      "location": "OH, United States",
-      "country_code": "US"
     },
     "210810131": {
       "title": "Business Manager - Business Banking Product Deposit",
@@ -3071,12 +3059,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810946",
       "location": "New York, NY, United States",
       "country_code": "US"
-    },
-    "210810960": {
-      "title": "Global Banking Deal Services - Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810960",
-      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
-      "country_code": "AR"
     },
     "210810961": {
       "title": "U.S. Private Bank \u2013 Program Analyst",
@@ -5166,12 +5148,6 @@
       "location": "Fort Worth, TX, United States",
       "country_code": "US"
     },
-    "210782954": {
-      "title": "Associate Banker, 30 Hours, North Dallas/Carrollton, TX Area - Multiple Locations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782954",
-      "location": "Dallas, TX, United States",
-      "country_code": "US"
-    },
     "210783922": {
       "title": "Virtual Banker I - Plano, TX",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783922",
@@ -5639,12 +5615,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809386",
       "location": "Syracuse, NY, United States",
       "country_code": "US"
-    },
-    "210809437": {
-      "title": "Payment Lifecycle Manager I - Investigations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809437",
-      "location": "Philippines",
-      "country_code": "PH"
     },
     "210809506": {
       "title": "Bank Controllers, LEC - Associate",
@@ -6354,12 +6324,6 @@
       "location": "Clarksville, TN, United States",
       "country_code": "US"
     },
-    "210780012": {
-      "title": "Credit Support Manager II (AVP)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780012",
-      "location": "Metro Manila, National Capital Region, Philippines",
-      "country_code": "PH"
-    },
     "210781318": {
       "title": "Associate Banker, 30 Hours, Southeast Valley, AZ Area - Multiple Locations",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781318",
@@ -6550,12 +6514,6 @@
       "title": "Home Lending - Customer Outreach - Collections Specialist II",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803738",
       "location": "Philippines",
-      "country_code": "PH"
-    },
-    "210803769": {
-      "title": "Quant Analytics Senior Associate- Audience Management Validation (Data Management/Data Governance)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803769",
-      "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
     },
     "210803841": {
@@ -7782,12 +7740,6 @@
       "location": "Great Neck, NY, United States",
       "country_code": "US"
     },
-    "210804878": {
-      "title": "2027 Commercial Real Estate Full-Time Analyst Program - Real Estate Banking (Washington D.C.)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804878",
-      "location": "Washington, DC, United States",
-      "country_code": "US"
-    },
     "210804909": {
       "title": "Global Corporate Banking Events Management Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804909",
@@ -8999,6 +8951,54 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799654",
       "location": "Wilmington, DE, United States",
       "country_code": "US"
+    },
+    "210799850": {
+      "title": "Client Service Associate II",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799850",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210800139": {
+      "title": "Branch Manager - Fort Worth Market - Fort Worth, TX.",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800139",
+      "location": "Fort Worth, TX, United States",
+      "country_code": "US"
+    },
+    "210800488": {
+      "title": "Generative and Agentic AI Operational Risk Management Lead- Compliance, Conduct and Operational Risk - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800488",
+      "location": "Brooklyn, NY, United States",
+      "country_code": "US"
+    },
+    "210801026": {
+      "title": "Lead Software Engineer - Java/AWS/Agentic",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801026",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210801179": {
+      "title": "Global Investment Banking - ECM Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801179",
+      "location": "Seoul, Korea, Republic of",
+      "country_code": "KR"
+    },
+    "210801788": {
+      "title": "Sr. Lead Infrastructure Engineer - Mainframe and Midrange Storage",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801788",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210802914": {
+      "title": "J.P. Morgan Wealth Management - Senior Product Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802914",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210803391": {
+      "title": "Lead Architect",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803391",
+      "location": "Dublin, Ireland",
+      "country_code": "IE"
     }
   },
   "PJT Partners": {
@@ -16275,12 +16275,6 @@
       "location": "Arlington, Virginia, USA",
       "country_code": "USA"
     },
-    "10559491": {
-      "title": "Senior Financial Analyst, Canada Customer Fulfillment",
-      "url": "https://www.amazon.jobs/en/jobs/10559491/senior-financial-analyst-canada-customer-fulfillment",
-      "location": "Vancouver, British Columbia, CAN",
-      "country_code": "CAN"
-    },
     "10554686": {
       "title": " Sr Forecasting Analyst, Amazon Advertising",
       "url": "https://www.amazon.jobs/en/jobs/10554686/sr-forecasting-analyst-amazon-advertising",
@@ -17396,12 +17390,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10475106/indirect-tax-risk-assurance-analyst-intl-indirect-tax-controllership",
       "location": "Bratislava, Bratislavsk\u00fd kraj, SVK",
       "country_code": "SVK"
-    },
-    "10447418": {
-      "title": "Senior Financial Analyst, NACF, ARS",
-      "url": "https://www.amazon.jobs/en/jobs/10447418/senior-financial-analyst-nacf-ars",
-      "location": "Bellevue, Washington, USA",
-      "country_code": "USA"
     },
     "10496631": {
       "title": "Business Analyst II, WW FBA, FBA Analytics",
@@ -42556,13 +42544,13 @@
       "title": "Client Success Associate (Associate Account Manager)",
       "url": "https://jobs.jobvite.com/webmd/job/omxbxfwl"
     },
-    "https://jobs.jobvite.com/webmd/job/os5rAfwi": {
-      "title": "Client Success Manager",
-      "url": "https://jobs.jobvite.com/webmd/job/os5rAfwi"
-    },
     "https://jobs.jobvite.com/webmd/job/okLUAfwj": {
       "title": "Client Success Manager",
       "url": "https://jobs.jobvite.com/webmd/job/okLUAfwj"
+    },
+    "https://jobs.jobvite.com/webmd/job/os5rAfwi": {
+      "title": "Client Success Manager",
+      "url": "https://jobs.jobvite.com/webmd/job/os5rAfwi"
     },
     "https://jobs.jobvite.com/webmd/job/ot60AfwT": {
       "title": "Client Success Manager",
@@ -52838,85 +52826,105 @@
     }
   },
   "Gainwell": {
-    "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Help-Desk-Technician-Assistant-%28Onsite%2C-Oklahoma-City%2C-OK%29-OK-73107-2411/1445131000/": {
-      "title": "Help Desk Technician Assistant (Onsite, Oklahoma City, OK)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Help-Desk-Technician-Assistant-%28Onsite%2C-Oklahoma-City%2C-OK%29-OK-73107-2411/1445131000/"
+    "https://jobs.gainwelltechnologies.com/job/Baton-Rouge-Provider-Enrollment-Field-Representative-Baton-Rouge-%28Louisiana-Site-Visits%29-LA-70809-0204/1335171400/": {
+      "title": "Provider Enrollment Field Representative - Baton Rouge (Louisiana Site Visits)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Baton-Rouge-Provider-Enrollment-Field-Representative-Baton-Rouge-%28Louisiana-Site-Visits%29-LA-70809-0204/1335171400/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Business-Analyst-BPM-Trainer-eLearning-PA-99999/1425563600/": {
-      "title": "Lead Business Analyst - BPM Trainer / eLearning",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Business-Analyst-BPM-Trainer-eLearning-PA-99999/1425563600/"
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Project-Manager-Operational-Readiness-%28Remote%2C-US%29-KS-99999/1446367600/": {
+      "title": "Project Manager - Operational Readiness (Remote, US)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Project-Manager-Operational-Readiness-%28Remote%2C-US%29-KS-99999/1446367600/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Jackson-Provider-Enrollment-Quality-Analyst-Jackson%2C-MS-%28Onsite%29-MS-39201/1435741800/": {
+      "title": "Provider Enrollment Quality Analyst - Jackson, MS (Onsite)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Jackson-Provider-Enrollment-Quality-Analyst-Jackson%2C-MS-%28Onsite%29-MS-39201/1435741800/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Bilingual-Call-Center-Representative-%28Medical%29-Remote-California-CA-99999/1425735300/": {
+      "title": "Bilingual Call Center Representative (Medical) - Remote California",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Bilingual-Call-Center-Representative-%28Medical%29-Remote-California-CA-99999/1425735300/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/West-Sacramento-Out-of-State-Provider-Specialist-Onsite-West-Sacramento%2C-CA-CA-95605-1630/1445225500/": {
+      "title": "Out-of-State Provider Specialist - Onsite - West Sacramento, CA",
+      "url": "https://jobs.gainwelltechnologies.com/job/West-Sacramento-Out-of-State-Provider-Specialist-Onsite-West-Sacramento%2C-CA-CA-95605-1630/1445225500/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Madison-Special-Projects-Assistant-On-Site-Madison%2C-WI-WI-53784-0001/1446340500/": {
+      "title": "Special Projects Assistant - On-Site Madison, WI",
+      "url": "https://jobs.gainwelltechnologies.com/job/Madison-Special-Projects-Assistant-On-Site-Madison%2C-WI-WI-53784-0001/1446340500/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Drug-Rebate-Product-Manager-FL-99999/1446441600/": {
+      "title": "Drug Rebate Product Manager",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Drug-Rebate-Product-Manager-FL-99999/1446441600/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Advisor-Application-Architect-KY-99999/1436000500/": {
+      "title": "Advisor Application Architect",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Advisor-Application-Architect-KY-99999/1436000500/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Project-Manager-Operational-Readiness-%28Remote%2C-US%29-VA-99999/1446370300/": {
+      "title": "Project Manager - Operational Readiness (Remote, US)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Project-Manager-Operational-Readiness-%28Remote%2C-US%29-VA-99999/1446370300/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Applications-Developer-%28NCPDPEDIMMIS%29-PA-99999/1435860000/": {
+      "title": "Healthcare Applications Developer (NCPDP/EDI/MMIS)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Applications-Developer-%28NCPDPEDIMMIS%29-PA-99999/1435860000/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Gold-River-Bilingual-Contact-Center-Business-Analyst-Hybrid-Gold-River%2C-CA-CA-95670/1436028000/": {
+      "title": "Bilingual Contact Center Business Analyst - Hybrid Gold River, CA",
+      "url": "https://jobs.gainwelltechnologies.com/job/Gold-River-Bilingual-Contact-Center-Business-Analyst-Hybrid-Gold-River%2C-CA-CA-95670/1436028000/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Transformation-Director-%28Testing-&-Quality-Services%29-TX-99999/1406346500/": {
+      "title": "Transformation Director (Testing & Quality Services)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Transformation-Director-%28Testing-&-Quality-Services%29-TX-99999/1406346500/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Clinical-DRG-Auditor-Remote-US-TX-99999/1381452100/": {
+      "title": "Clinical DRG Auditor - Remote US",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Clinical-DRG-Auditor-Remote-US-TX-99999/1381452100/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-C-_Net-Application-Developer-TX-99999/1446318400/": {
+      "title": "C# .Net Application Developer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-C-_Net-Application-Developer-TX-99999/1446318400/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Medicaid-Pharmacy-Systems-Developer-NJ-99999/1435854000/": {
+      "title": "Senior Medicaid Pharmacy Systems Developer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Medicaid-Pharmacy-Systems-Developer-NJ-99999/1435854000/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-TSQL-Developer-CO-99999/1415891700/": {
+      "title": "TSQL Developer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-TSQL-Developer-CO-99999/1415891700/"
     },
     "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Application-Architect-%28_NET-&-AWS%29-TX-99999/1435390800/": {
       "title": "Lead Application Architect (.NET & AWS)",
       "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Application-Architect-%28_NET-&-AWS%29-TX-99999/1435390800/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Gold-River-ServiceNow-Developer-Gold-River%2C-California-CA-95670/1445160500/": {
-      "title": "ServiceNow Developer - Gold River, California",
-      "url": "https://jobs.gainwelltechnologies.com/job/Gold-River-ServiceNow-Developer-Gold-River%2C-California-CA-95670/1445160500/"
-    },
     "https://jobs.gainwelltechnologies.com/job/Saint-Thomas-Provider-Enrollment-Specialist-Saint-Thomas%2C-U_S_-Virgin-Islands-%28Onsite%29-VI-00802-5003/1425365200/": {
       "title": "Provider Enrollment Specialist - Saint Thomas, U.S. Virgin Islands (Onsite)",
       "url": "https://jobs.gainwelltechnologies.com/job/Saint-Thomas-Provider-Enrollment-Specialist-Saint-Thomas%2C-U_S_-Virgin-Islands-%28Onsite%29-VI-00802-5003/1425365200/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-C-_Net-Developer-FL-99999/1445130300/": {
-      "title": "Early Career C# .Net Developer",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-C-_Net-Developer-FL-99999/1445130300/"
     },
     "https://jobs.gainwelltechnologies.com/job/Gold-River-Senior-Project-Manager-%28Gold-River%2C-CA%29-CA-95670/1445171800/": {
       "title": "Senior Project Manager (Gold River, CA)",
       "url": "https://jobs.gainwelltechnologies.com/job/Gold-River-Senior-Project-Manager-%28Gold-River%2C-CA%29-CA-95670/1445171800/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Jackson-Call-Center-Representative-Jackson%2C-MS-%28Onsite%29-MS-39211/1435592000/": {
-      "title": "Call Center Representative - Jackson, MS (Onsite)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Jackson-Call-Center-Representative-Jackson%2C-MS-%28Onsite%29-MS-39211/1435592000/"
+    "https://jobs.gainwelltechnologies.com/job/Gold-River-ServiceNow-Developer-Gold-River%2C-California-CA-95670/1445160500/": {
+      "title": "ServiceNow Developer - Gold River, California",
+      "url": "https://jobs.gainwelltechnologies.com/job/Gold-River-ServiceNow-Developer-Gold-River%2C-California-CA-95670/1445160500/"
     },
     "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Rx-Client-Delivery-Leader-SC-99999/1415297500/": {
       "title": "Director, Rx Client Delivery Leader",
       "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Rx-Client-Delivery-Leader-SC-99999/1415297500/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Business-Analyst-PMSO-Greater-Sacramento%2C-CA-CA-99999/1454156500/": {
-      "title": "Business Analyst - PMSO - Greater Sacramento, CA",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Business-Analyst-PMSO-Greater-Sacramento%2C-CA-CA-99999/1454156500/"
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Business-Analyst-BPM-Trainer-eLearning-PA-99999/1425563600/": {
+      "title": "Lead Business Analyst - BPM Trainer / eLearning",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Business-Analyst-BPM-Trainer-eLearning-PA-99999/1425563600/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Baton-Rouge-Provider-Enrollment-Field-Representative-New-Orleans-%28Louisiana-Site-Visits%29-LA-70809-0204/1454146000/": {
-      "title": "Provider Enrollment Field Representative - New Orleans (Louisiana Site Visits)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Baton-Rouge-Provider-Enrollment-Field-Representative-New-Orleans-%28Louisiana-Site-Visits%29-LA-70809-0204/1454146000/"
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-C-_Net-Developer-FL-99999/1445130300/": {
+      "title": "Early Career C# .Net Developer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-C-_Net-Developer-FL-99999/1445130300/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Quality-Verification-Specialist-TX-99999/1444797100/": {
-      "title": "Senior Quality Verification Specialist",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Quality-Verification-Specialist-TX-99999/1444797100/"
+    "https://jobs.gainwelltechnologies.com/job/Jackson-Call-Center-Representative-Jackson%2C-MS-%28Onsite%29-MS-39211/1435592000/": {
+      "title": "Call Center Representative - Jackson, MS (Onsite)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Jackson-Call-Center-Representative-Jackson%2C-MS-%28Onsite%29-MS-39211/1435592000/"
     },
-    "https://jobs.gainwelltechnologies.com/job/Bangalore-FileNet-with-Java-Developer-KA-560100/1416561000/": {
-      "title": "FileNet with Java Developer",
-      "url": "https://jobs.gainwelltechnologies.com/job/Bangalore-FileNet-with-Java-Developer-KA-560100/1416561000/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-C-Application-Designer-DE-99999/1444769500/": {
-      "title": "C# Application Designer",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-C-Application-Designer-DE-99999/1444769500/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Advisor-Full-Stack-Engineer-%28_NET%2C-React%2C-AWS%29-TX-99999/1434782900/": {
-      "title": "Advisor Full Stack Engineer (.NET, React, AWS)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Advisor-Full-Stack-Engineer-%28_NET%2C-React%2C-AWS%29-TX-99999/1434782900/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Full-Stack-Engineer-%28_NET%2C-React%2C-Cloud%29-TX-99999/1434764400/": {
-      "title": "Senior Full Stack Engineer (.NET, React, Cloud)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Full-Stack-Engineer-%28_NET%2C-React%2C-Cloud%29-TX-99999/1434764400/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Account-Program-Manager-NY-99999/1407826400/": {
-      "title": "Account Program Manager",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Account-Program-Manager-NY-99999/1407826400/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Experienced-Database-Administrator-TX-99999/1444268100/": {
-      "title": "Experienced Database Administrator",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Experienced-Database-Administrator-TX-99999/1444268100/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Madison-Disability-Associate-Team-Lead-Madison%2C-WI-WI-53703-3445/1444208000/": {
-      "title": "Disability Associate Team Lead - Madison, WI",
-      "url": "https://jobs.gainwelltechnologies.com/job/Madison-Disability-Associate-Team-Lead-Madison%2C-WI-WI-53703-3445/1444208000/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Hyderabad-Gen-AI-Engineer-%28CProC-with-GitHub-Copilot%29-TG-500032/1434215200/": {
-      "title": "Gen AI Engineer (C/Pro*C with GitHub Copilot)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Hyderabad-Gen-AI-Engineer-%28CProC-with-GitHub-Copilot%29-TG-500032/1434215200/"
+    "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Help-Desk-Technician-Assistant-%28Onsite%2C-Oklahoma-City%2C-OK%29-OK-73107-2411/1445131000/": {
+      "title": "Help Desk Technician Assistant (Onsite, Oklahoma City, OK)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Help-Desk-Technician-Assistant-%28Onsite%2C-Oklahoma-City%2C-OK%29-OK-73107-2411/1445131000/"
     }
   },
   "Happen Bank": {
@@ -58989,6 +58997,14 @@
     }
   },
   "Capital One": {
+    "https://www.capitalonecareers.com/job/new-york/senior-manager-product-manager-data-analysis-and-governance/1732/101405879712": {
+      "title": "10140587971210/01/2026Senior Manager, Product Manager-Data Analysis & GovernanceNew York, NY",
+      "url": "https://www.capitalonecareers.com/job/new-york/senior-manager-product-manager-data-analysis-and-governance/1732/101405879712"
+    },
+    "https://www.capitalonecareers.com/job/san-jose/ai-engineer-4-ai-foundations/1732/101042090816": {
+      "title": "10104209081611/27/2026AI Engineer 4 (AI Foundations)San Jose, CA",
+      "url": "https://www.capitalonecareers.com/job/san-jose/ai-engineer-4-ai-foundations/1732/101042090816"
+    },
     "https://www.capitalonecareers.com/job/mclean/manager-product-manager-retail-bank-data/1732/101998138080": {
       "title": "10199813808010/15/2026Manager, Product Manager, Retail Bank DataMcLean, VA",
       "url": "https://www.capitalonecareers.com/job/mclean/manager-product-manager-retail-bank-data/1732/101998138080"
@@ -59024,10 +59040,6 @@
     "https://www.capitalonecareers.com/job/new-york/full-stack-engineer-5-ai-and-emerging-tech/1732/103080946352": {
       "title": "10308094635211/09/2026Full Stack Engineer 5 (AI & Emerging Tech)New York, NY",
       "url": "https://www.capitalonecareers.com/job/new-york/full-stack-engineer-5-ai-and-emerging-tech/1732/103080946352"
-    },
-    "https://www.capitalonecareers.com/job/mclean/sr-business-analyst-retail-and-small-business-bank-orgs/1732/100639142944": {
-      "title": "10063914294411/24/2026Sr. Business Analyst - Retail and Small Business Bank OrgsMcLean, VA",
-      "url": "https://www.capitalonecareers.com/job/mclean/sr-business-analyst-retail-and-small-business-bank-orgs/1732/100639142944"
     }
   },
   "BMO": {
