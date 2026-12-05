@@ -1,10 +1,136 @@
 {
   "JPMorgan Chase": {
+    "210813244": {
+      "title": "Relationship Banker - Grove City - Grove City, OH",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813244",
+      "location": "Grove City, OH, United States",
+      "country_code": "US"
+    },
+    "210814253": {
+      "title": "Part Time (30 Hours) Associate Banker, Beaumont, CA - Beaumont Highland Springs Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814253",
+      "location": "Beaumont, CA, United States",
+      "country_code": "US"
+    },
+    "210574371": {
+      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Louisville, KY (The Summit)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210574371",
+      "location": "Louisville, KY, United States",
+      "country_code": "US"
+    },
+    "210737199": {
+      "title": "Lead Software Engineer (Databricks & AWS)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210737199",
+      "location": "Dublin, Ireland",
+      "country_code": "IE"
+    },
+    "210766085": {
+      "title": "Lead Software Engineer - Python/PySpark/Databricks/AWS",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766085",
+      "location": "Wilmington, DE, United States",
+      "country_code": "US"
+    },
+    "210772060": {
+      "title": "Technology Risk and Controls Lead",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772060",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210772104": {
+      "title": "Personalization Product Manager - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210772104",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210773316": {
+      "title": "International Consumer Banking - Operational Risk Associate (all genders)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773316",
+      "location": "Berlin, Germany",
+      "country_code": "DE"
+    },
     "210776626": {
       "title": "Client Data",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776626",
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
+    },
+    "210780802": {
+      "title": "J.P. Morgan Wealth Management - Private Client Investment Associate - Dallas, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780802",
+      "location": "Dallas, TX, United States",
+      "country_code": "US"
+    },
+    "210781175": {
+      "title": "Associate Banker, 30 Hours, Philadelphia, PA Area - Multiple Locations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210781175",
+      "location": "Philadelphia, PA, United States",
+      "country_code": "US"
+    },
+    "210782561": {
+      "title": "Associate Banker, 30 Hours, Chicago Cook County NW Area - Multiple locations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782561",
+      "location": "Arlington Heights, IL, United States",
+      "country_code": "US"
+    },
+    "210782634": {
+      "title": "Wealth Management, Derivatives Risk Management, Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782634",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210782945": {
+      "title": "Associate Banker, 30 Hours, Garland/Rockwall, TX Area - Multiple Locations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782945",
+      "location": "Garland, TX, United States",
+      "country_code": "US"
+    },
+    "210783165": {
+      "title": "Software Engineer III (Java/AWS) \u2014 Alternatives Technology",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783165",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210783295": {
+      "title": "J.P. Morgan Advisors - Senior Client Associate- Palm Beach Gardens, FL",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783295",
+      "location": "Palm Beach Gardens, FL, United States",
+      "country_code": "US"
+    },
+    "210783909": {
+      "title": "Virtual Banker I - Columbus, OH",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783909",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210783922": {
+      "title": "Virtual Banker I - Plano, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783922",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210783923": {
+      "title": "Virtual Banker II - Plano, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783923",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210784881": {
+      "title": "Regulatory Strategy Officer - Compliance - Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784881",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210787440": {
+      "title": "Private Client Banker - Levittown Town Center Branch - Levittown, PA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787440",
+      "location": "Levittown, PA, United States",
+      "country_code": "US"
+    },
+    "210787522": {
+      "title": "Software Engineer III (Java/AWS)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787522",
+      "location": "New York, NY, United States",
+      "country_code": "US"
     },
     "210788302": {
       "title": "Senior Lead Site Reliability Engineer - Cloud Data & Databricks",
@@ -12,11 +138,41 @@
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
     },
+    "210788525": {
+      "title": "Vice President- Finance & Business Management, Subsidiary Banking",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788525",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210790857": {
+      "title": "Site Reliability Engineer II",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790857",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210791973": {
+      "title": "Operations Control Manager- Consumer and Community Banking -Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791973",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210794622": {
+      "title": "Senior Partner Growth Marketing Manager",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794622",
+      "location": "San Francisco, CA, United States",
+      "country_code": "US"
+    },
     "210794818": {
       "title": "Asset Servicing Associate - Custody Operations",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794818",
       "location": "Philippines",
       "country_code": "PH"
+    },
+    "210794875": {
+      "title": "Asset Servicing - Corporate Action Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794875",
+      "location": "BOURNEMOUTH, DORSET, United Kingdom",
+      "country_code": "GB"
     },
     "210795341": {
       "title": "Product Delivery Analyst",
@@ -24,11 +180,53 @@
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
     },
+    "210795355": {
+      "title": "Director of Software Engineering - Backend ( Java, AWS, AI)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795355",
+      "location": "Bengaluru, Karnataka, India",
+      "country_code": "IN"
+    },
+    "210797636": {
+      "title": "Virtual Banker II - Garage - Plano, TX or Columbus, OH",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797636",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210798463": {
+      "title": "Asset Management - Product Owner - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798463",
+      "location": "Brooklyn, NY, United States",
+      "country_code": "US"
+    },
+    "210798563": {
+      "title": "Software Engineer III - Java / AI / Spark / SRE",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798563",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210798902": {
+      "title": "Senior Product Associate - Consumer Security Operations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798902",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210799048": {
+      "title": "Customer Success Senior Associate  - WorkSmarter",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799048",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
     "210799154": {
       "title": "Lead Software Engineer - Java Fullstack (Angular/React JS)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799154",
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
+    },
+    "210799739": {
+      "title": "Banker Analyst - Commercial & Specialized Industries - Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799739",
+      "location": "Washington, DC, United States",
+      "country_code": "US"
     },
     "210799784": {
       "title": "Relationship Banker - Adair and N 4th Ave Branch - Cornelius, OR (Spanish and English Bilingual Preferred)",
@@ -36,10 +234,46 @@
       "location": "Cornelius, OR, United States",
       "country_code": "US"
     },
-    "210801499": {
-      "title": "Private Client Banker - East 57th and Regal Branch - Spokane, WA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801499",
-      "location": "Spokane, WA, United States",
+    "210801002": {
+      "title": "Chief Of Staff - Client Onboarding & Documents Engineering (C.O.D.E.)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801002",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210801063": {
+      "title": "Associate Banker, 20 Hours, Chicago, IL - Bridgeport Halsted Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801063",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210801294": {
+      "title": "Corporate Responsibility COO, Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801294",
+      "location": "Washington, DC, United States",
+      "country_code": "US"
+    },
+    "210801354": {
+      "title": "Senior Product Associate - Wholesale Lending",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801354",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210801562": {
+      "title": "Technology Project Manager III - Payments, Global Banking",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801562",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210802036": {
+      "title": "Program/Project Manager- Client Service Admin & Support",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802036",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210802129": {
+      "title": "Senior Training Specialist - Chase Travel",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802129",
+      "location": "Heathrow, FL, United States",
       "country_code": "US"
     },
     "210802423": {
@@ -60,16 +294,136 @@
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
+    "210803008": {
+      "title": "Workplace Solutions - Global Head of Business Readiness - Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803008",
+      "location": "Newark, DE, United States",
+      "country_code": "US"
+    },
+    "210803045": {
+      "title": "Assistant General Counsel - Wealth Management Investment Products - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803045",
+      "location": "OH, United States",
+      "country_code": "US"
+    },
+    "210803524": {
+      "title": "Community Manager - Multi-Territory - Charlotte, NC",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803524",
+      "location": "Charlotte, NC, United States",
+      "country_code": "US"
+    },
+    "210804539": {
+      "title": "Trade Support Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804539",
+      "location": "NY, United States",
+      "country_code": "US"
+    },
     "210804688": {
       "title": "Lead Software Engineer Java , React , AWS",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804688",
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
+    "210804895": {
+      "title": "Vice President, Product Manager - Identity",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804895",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210804966": {
+      "title": "Senior Product Associate, Card Customer Experience and Benefits",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804966",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210804973": {
+      "title": "Private Client Banker - SE Wisconsin/Northern IL Market - Gurnee, IL",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804973",
+      "location": "Gurnee, IL, United States",
+      "country_code": "US"
+    },
+    "210805424": {
+      "title": "Trade Lifecycle Analyst/Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805424",
+      "location": "BOURNEMOUTH, DORSET, United Kingdom",
+      "country_code": "GB"
+    },
+    "210806159": {
+      "title": "Branch Manager - San Jose Markets - San Jose, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806159",
+      "location": "San Jose, CA, United States",
+      "country_code": "US"
+    },
+    "210806384": {
+      "title": "Lead Software Engineer - Java or Python, Agentic AI",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806384",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210806758": {
+      "title": "Credit Card: Customer Service Account Specialist I",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806758",
+      "location": "Heathrow, FL, United States",
+      "country_code": "US"
+    },
+    "210807106": {
+      "title": "Latin-American and Canada Resiliency Senior Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807106",
+      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+      "country_code": "AR"
+    },
+    "210807599": {
+      "title": "Branch Manager - Northern Utah",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807599",
+      "location": "Layton, UT, United States",
+      "country_code": "US"
+    },
+    "210807743": {
+      "title": "J.P. Morgan Wealth Management - Private Client Investment Associate - Dallas, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807743",
+      "location": "Dallas, TX, United States",
+      "country_code": "US"
+    },
+    "210808161": {
+      "title": "Technology support III - vMware",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808161",
+      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+      "country_code": "AR"
+    },
+    "210808165": {
+      "title": "Head of Design Operations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808165",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210808210": {
+      "title": "Software Engineer III - React Developer",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808210",
+      "location": "Hyderabad, Telangana, India",
+      "country_code": "IN"
+    },
+    "210808265": {
+      "title": "Associate Relationship Banker - Greater Virginia Market - Falls Church, VA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808265",
+      "location": "Falls Church, VA, United States",
+      "country_code": "US"
+    },
+    "210808280": {
+      "title": "Head of JPMSE Anti-Money Laundering (AML) Investigations  - Executive Director (all genders)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808280",
+      "location": "Frankfurt a. Main, Germany",
+      "country_code": "DE"
+    },
     "210809936": {
       "title": "Lead Software Engineer",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809936",
       "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210810021": {
+      "title": "Global Derivatives Services Operations Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810021",
+      "location": "Newark, DE, United States",
       "country_code": "US"
     },
     "210810331": {
@@ -78,11 +432,65 @@
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
     },
+    "210810353": {
+      "title": "Workplace Solutions - Assistant General Counsel, Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810353",
+      "location": "Dublin, Ireland",
+      "country_code": "IE"
+    },
+    "210810440": {
+      "title": "Associate Banker, 30 Hours, Madison, WI - East Towne Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810440",
+      "location": "Madison, WI, United States",
+      "country_code": "US"
+    },
     "210810487": {
       "title": "Software Engineer III - Java, React, Cloud",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810487",
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
+    },
+    "210810488": {
+      "title": "Business Management Associate, Commercial & Investment Bank",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810488",
+      "location": "LONDON, United Kingdom",
+      "country_code": "GB"
+    },
+    "210810523": {
+      "title": "Finance & Business Management",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810523",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210810574": {
+      "title": "Senior Product Delivery Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810574",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210810586": {
+      "title": "Paymments-Digital Banking-Entitlements & Permissions Platform-Product Manager-Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810586",
+      "location": "Palo Alto, CA, United States",
+      "country_code": "US"
+    },
+    "210810707": {
+      "title": "2035272: Vendor Management Analyst II (OPVM09)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810707",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210811044": {
+      "title": "Program Director -Middle Market Banking & Specialized Industries - Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811044",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210811057": {
+      "title": "Part Time (30 Hours) Associate Banker, Carmel By The Sea Branch, Carmel, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811057",
+      "location": "Carmel, CA, United States",
+      "country_code": "US"
     },
     "210811092": {
       "title": "Asset Associate I",
@@ -96,11 +504,41 @@
       "location": "India",
       "country_code": "IN"
     },
+    "210811199": {
+      "title": "Part Time (20 Hours) Associate Banker, Cleary and Nob Hill Branch, Plantation, FL",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811199",
+      "location": "Plantation, FL, United States",
+      "country_code": "US"
+    },
+    "210811223": {
+      "title": "Part time (30 hours) Associate Banker- Stonebridge- Chesterfield, VA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811223",
+      "location": "Chesterfield, VA, United States",
+      "country_code": "US"
+    },
     "210811255": {
       "title": "Business & Operations Specialist",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811255",
       "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
+    },
+    "210811294": {
+      "title": "Senior Product Portfolio Operations Associate- Enrichment and Engagement",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811294",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210811392": {
+      "title": "Software Engineer III - Automation",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811392",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210811402": {
+      "title": "Senior Associate - Assessments & Exercises",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811402",
+      "location": "Washington, DC, United States",
+      "country_code": "US"
     },
     "210811525": {
       "title": "Lead Software Engineer- Java Full stack",
@@ -126,10 +564,70 @@
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
     },
+    "210811731": {
+      "title": "Business Process Management Manager",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811731",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210811774": {
+      "title": "Business Relationship Manager I-Officer",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811774",
+      "location": "North Andover, MA, United States",
+      "country_code": "US"
+    },
+    "210811788": {
+      "title": "Associate Banker, 20 Hours, Homewood, IL - Homewood Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811788",
+      "location": "Homewood, IL, United States",
+      "country_code": "US"
+    },
+    "210811817": {
+      "title": "Software Engineer III (Java/React)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811817",
+      "location": "NY, United States",
+      "country_code": "US"
+    },
+    "210811850": {
+      "title": "Private Client Banker - Claremont Village - Claremont, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811850",
+      "location": "Claremont, CA, United States",
+      "country_code": "US"
+    },
+    "210812125": {
+      "title": "Private Client Banker - Bowen - Arlington TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812125",
+      "location": "Arlington, TX, United States",
+      "country_code": "US"
+    },
+    "210812249": {
+      "title": "Finance Operations Specialist, Airlines Reporting Corporation (ARC)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812249",
+      "location": "Metro Manila, National Capital Region, Philippines",
+      "country_code": "PH"
+    },
     "210812279": {
       "title": "Sr Manager of Software Engineering",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812279",
       "location": "Palo Alto, CA, United States",
+      "country_code": "US"
+    },
+    "210812340": {
+      "title": "Branch Operations Lead - Paramus, NJ",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812340",
+      "location": "Paramus, NJ, United States",
+      "country_code": "US"
+    },
+    "210812341": {
+      "title": "Commercial Banking - Innovation Economy Chief Administrative Office \u2013 Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812341",
+      "location": "San Francisco, CA, United States",
+      "country_code": "US"
+    },
+    "210812400": {
+      "title": "Associate Banker, 20 Hours, Huntington, WV - Huntington Main Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812400",
+      "location": "Huntington, WV, United States",
       "country_code": "US"
     },
     "210812503": {
@@ -150,6 +648,18 @@
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
     },
+    "210812752": {
+      "title": "Sr. Principal Software Engineer - Applications - IAM Data Services",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812752",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210812754": {
+      "title": "Senior Principal Software Engineer - Data Platform Engineering and Resiliency",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812754",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
     "210812841": {
       "title": "Software Engineer III-Databricks, AI/ML, PySpark, Pythonn",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812841",
@@ -168,11 +678,77 @@
       "location": "LONDON, United Kingdom",
       "country_code": "GB"
     },
+    "210812930": {
+      "title": "Branch Manager - Akron Market - Akron, OH",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812930",
+      "location": "Akron, OH, United States",
+      "country_code": "US"
+    },
+    "210812931": {
+      "title": "Virtual Community Manager - Financial Health Delivery - Tempe, AZ",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812931",
+      "location": "Tempe, AZ, United States",
+      "country_code": "US"
+    },
+    "210812943": {
+      "title": "Client Service Specialist III",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812943",
+      "location": "NC, United States",
+      "country_code": "US"
+    },
+    "210812942": {
+      "title": "Associate Banker, 30 Hours, Rockford, IL - State and Mulford Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812942",
+      "location": "Rockford, IL, United States",
+      "country_code": "US"
+    },
+    "210812966": {
+      "title": "Technical Project Manager III - Risk",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812966",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210813036": {
+      "title": "Branch Operation Lead - Dallas Metro Market - Dallas TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813036",
+      "location": "Dallas, TX, United States",
+      "country_code": "US"
+    },
+    "210813055": {
+      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Buffaloe Road",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813055",
+      "location": "Raleigh, NC, United States",
+      "country_code": "US"
+    },
+    "210813060": {
+      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Burlington, NC",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813060",
+      "location": "Burlington, NC, United States",
+      "country_code": "US"
+    },
+    "210813065": {
+      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Meadowmont Village",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813065",
+      "location": "Chapel Hill, NC, United States",
+      "country_code": "US"
+    },
+    "210813190": {
+      "title": "Relationship Banker - Aspen Hill branch -Aspen Hill, Maryland",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813190",
+      "location": "Aspen Hill, MD, United States",
+      "country_code": "US"
+    },
     "210813197": {
       "title": "Senior Product Delivery Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813197",
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
+    },
+    "210813255": {
+      "title": "Part Time (30 Hours) Associate Banker, Newburyport Branch, Newburyport, MA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813255",
+      "location": "Newburyport, MA, United States",
+      "country_code": "US"
     },
     "210813260": {
       "title": "Loan Servicing IV - Centralized Money Movement",
@@ -180,16 +756,160 @@
       "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
     },
+    "210813328": {
+      "title": "Private Client Banker - Richmond Heights Branch - Richmond Heights, MO",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813328",
+      "location": "Richmond Heights, MO, United States",
+      "country_code": "US"
+    },
+    "210813340": {
+      "title": "Vice President - Security Operations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813340",
+      "location": "NY, United States",
+      "country_code": "US"
+    },
+    "210813364": {
+      "title": "Relationship Banker- Clark and Loop 20 Branch, Laredo, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813364",
+      "location": "Laredo, TX, United States",
+      "country_code": "US"
+    },
+    "210813380": {
+      "title": "Associate Banker, 30 Hours, South Charleston, WV - South Charleston Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813380",
+      "location": "South Charleston, WV, United States",
+      "country_code": "US"
+    },
+    "210813406": {
+      "title": "J.P. Morgan Wealth Management - Private Client Advisor - Tampa North",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813406",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210813456": {
+      "title": "Branch Operations Lead - La Mesa Branch, La Mesa, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813456",
+      "location": "La Mesa, CA, United States",
+      "country_code": "US"
+    },
+    "210813500": {
+      "title": "Senior Home Lending Advisor - Richmond, VA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813500",
+      "location": "Richmond, VA, United States",
+      "country_code": "US"
+    },
+    "210813506": {
+      "title": "2027 \u2013 Firmwide \u2013 Switzerland Working Student \u2013 Asset Management Sales Support - Geneva",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813506",
+      "location": "Geneve, GE, Switzerland",
+      "country_code": "CH"
+    },
+    "210813550": {
+      "title": "Branch Operations Lead - Seven Corners - Falls Church, VA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813550",
+      "location": "Falls Church, VA, United States",
+      "country_code": "US"
+    },
+    "210813562": {
+      "title": "Branch Manager - West Central Market-Houston, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813562",
+      "location": "Houston, TX, United States",
+      "country_code": "US"
+    },
     "210813612": {
       "title": "Payment Lifecycle Manager - Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813612",
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
+    "210813627": {
+      "title": "Senior Home Lending Advisor, Milford, MA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813627",
+      "location": "Milford, MA, United States",
+      "country_code": "US"
+    },
+    "210813652": {
+      "title": "Branch Manager-Greater Woodlands Market-The Woodlands TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813652",
+      "location": "The Woodlands, TX, United States",
+      "country_code": "US"
+    },
+    "210813670": {
+      "title": "Associate Banker, 20 Hours, Greensboro, NC - Pisgah Church Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813670",
+      "location": "Greensboro, NC, United States",
+      "country_code": "US"
+    },
     "210813701": {
       "title": "Lead Software Engineer",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813701",
       "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210813702": {
+      "title": "Lead Applied AI/ML Engineer \u2013 AI Solutions Design, Data Science & Analysis",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813702",
+      "location": "Buenos Aires, Argentina",
+      "country_code": "AR"
+    },
+    "210813704": {
+      "title": "Learning and Development - Banking & Sales Enablement - Senior Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813704",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210813707": {
+      "title": "Software Engineer III (Java)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813707",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210813718": {
+      "title": "Relationship Manager - Business Resiliency - Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813718",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210813758": {
+      "title": "Client Service Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813758",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210813769": {
+      "title": "Client Success Senior Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813769",
+      "location": "Tempe, AZ, United States",
+      "country_code": "US"
+    },
+    "210813789": {
+      "title": "Product Controller",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813789",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210813817": {
+      "title": "Private Client Banker - Sierra Mountain Market - Roseville, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813817",
+      "location": "Roseville, CA, United States",
+      "country_code": "US"
+    },
+    "210813818": {
+      "title": "Private Client Banker - Sierra Mountain Market - Roseville, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813818",
+      "location": "Roseville, CA, United States",
+      "country_code": "US"
+    },
+    "210813841": {
+      "title": "U.S. Private Bank - Wealth Advisor - Executive Director or Managing Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813841",
+      "location": "Irvine, CA, United States",
+      "country_code": "US"
+    },
+    "210813857": {
+      "title": "Associate Banker, 30 Hours, Waco, TX - New Rd Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813857",
+      "location": "Waco, TX, United States",
       "country_code": "US"
     },
     "210813873": {
@@ -210,6 +930,18 @@
       "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
     },
+    "210813905": {
+      "title": "Product Associate - Brokerage",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813905",
+      "location": "LONDON, United Kingdom",
+      "country_code": "GB"
+    },
+    "210813909": {
+      "title": "Payments - Financial Institutions Group Sales - Southwestern Team - Senior Associate - Paris",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813909",
+      "location": "Paris, Paris, France",
+      "country_code": "FR"
+    },
     "210813912": {
       "title": "Billing Ops Payment Lifecycle",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813912",
@@ -228,10 +960,16 @@
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
-    "210813928": {
-      "title": "Branch Operations Lead - South Oakland Market - Farmington Hills, MI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813928",
-      "location": "Farmington Hills, MI, United States",
+    "210813943": {
+      "title": "Associate Banker, 20 Hours, Mount Pleasant, SC - Houston NorthCutt Branch",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813943",
+      "location": "Mount Pleasant, SC, United States",
+      "country_code": "US"
+    },
+    "210813966": {
+      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - McKinney, TX",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813966",
+      "location": "McKinney, TX, United States",
       "country_code": "US"
     },
     "210813971": {
@@ -240,10 +978,88 @@
       "location": "West Bloomfield, MI, United States",
       "country_code": "US"
     },
+    "210813980": {
+      "title": "Part Time (30Hour) - Associate Banker - (New Build) Lake Wylie - Lake Wylie, SC",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813980",
+      "location": "Lake Wylie, SC, United States",
+      "country_code": "US"
+    },
+    "210814024": {
+      "title": "Compliance and Operations Risk Test Senior Lead - Corporate Sector - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814024",
+      "location": "Tampa, FL, United States",
+      "country_code": "US"
+    },
+    "210814038": {
+      "title": "Branch Manager - Baton Rouge Bayou Market - Raceland, LA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814038",
+      "location": "Raceland, LA, United States",
+      "country_code": "US"
+    },
     "210814064": {
       "title": "Vice President, Product Manager - Data Management",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814064",
       "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
+    "210814068": {
+      "title": "Branch Operations Lead - (New Build) Hilltop and 66 Branch - Shawnee, KS",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814068",
+      "location": "Shawnee, KS, United States",
+      "country_code": "US"
+    },
+    "210814087": {
+      "title": "Brand Marketing - Wealth Management - Senior Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814087",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210814118": {
+      "title": "Business Relationship Manager I - Officer",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814118",
+      "location": "Dallas, TX, United States",
+      "country_code": "US"
+    },
+    "210814126": {
+      "title": "Private Client Banker - Chicago Heritage South - Chicago IL",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814126",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210814144": {
+      "title": "Associate Relationship Banker - The West End Minneapolis - Minneapolis, MN",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814144",
+      "location": "Saint Louis Park, MN, United States",
+      "country_code": "US"
+    },
+    "210814150": {
+      "title": "Social Media Senior Associate Program Operations",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814150",
+      "location": "Brooklyn, NY, United States",
+      "country_code": "US"
+    },
+    "210814189": {
+      "title": "Branch Manager  - Hallandale Beach Blvd - Hallandale Beach,  FL",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814189",
+      "location": "Hallandale Beach, FL, United States",
+      "country_code": "US"
+    },
+    "210814218": {
+      "title": "Business Relationship Manager Senior - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814218",
+      "location": "Richardson, TX, United States",
+      "country_code": "US"
+    },
+    "210814260": {
+      "title": "Private Client Banker - Sacramento East Market - Elk Grove, CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814260",
+      "location": "Elk Grove, CA, United States",
+      "country_code": "US"
+    },
+    "210814268": {
+      "title": "Commercial Banking-Multinational Corporation Banking-Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814268",
+      "location": "Orlando, FL, United States",
       "country_code": "US"
     },
     "210814271": {
@@ -270,6 +1086,108 @@
       "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
     },
+    "210814307": {
+      "title": "Senior Analyst - Firmwide Regulatory Reporting & Analysis",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814307",
+      "location": "Warszawa, Mazowieckie, Poland",
+      "country_code": "PL"
+    },
+    "210814308": {
+      "title": "Lead Technical Program Manager",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814308",
+      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
+      "country_code": "AR"
+    },
+    "210814321": {
+      "title": "India Branch \u2013 Currencies, FX, Derivatives Operations Associate",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814321",
+      "location": "Mumbai, Maharashtra, India",
+      "country_code": "IN"
+    },
+    "210814342": {
+      "title": "Party Reference Data Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814342",
+      "location": "Newark, DE, United States",
+      "country_code": "US"
+    },
+    "210814360": {
+      "title": "Assistant General Counsel - Payments Product Attorney - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814360",
+      "location": "Jersey City, NJ, United States",
+      "country_code": "US"
+    },
+    "210814381": {
+      "title": "Business Process Red Team Operator - Assessments & Exercises Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814381",
+      "location": "Columbus, OH, United States",
+      "country_code": "US"
+    },
+    "210814383": {
+      "title": "Payments \u2013 Sponsor Private Equity Backed Portfolio Company Payments - Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814383",
+      "location": "Chicago, IL, United States",
+      "country_code": "US"
+    },
+    "210814394": {
+      "title": "Payments \u2013 Sponsor Private Equity Backed Portfolio Company Payments - Executive Director",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814394",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210814425": {
+      "title": "Banker Analyst - Commercial & Specialized Industries - Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814425",
+      "location": "Philadelphia, PA, United States",
+      "country_code": "US"
+    },
+    "210814427": {
+      "title": "Senior Home Lending Advisor, Selbyville, DE",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814427",
+      "location": "Selbyville, DE, United States",
+      "country_code": "US"
+    },
+    "210814448": {
+      "title": "U.S. Private Bank - Lending Professional - New York -  2027 ReEntry Program",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814448",
+      "location": "New York, NY, United States",
+      "country_code": "US"
+    },
+    "210814514": {
+      "title": "Senior Home Lending Advisor - Riverside CA",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814514",
+      "location": "Riverside, CA, United States",
+      "country_code": "US"
+    },
+    "210814544": {
+      "title": "Treasury Sales Associate - Technology & Disruptive Commerce",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814544",
+      "location": "NY, United States",
+      "country_code": "US"
+    },
+    "210814552": {
+      "title": "Business Relationship Manager Senior - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814552",
+      "location": "Thousand Oaks, CA, United States",
+      "country_code": "US"
+    },
+    "210814553": {
+      "title": "Treasury Sales Associate - Technology & Disruptive Commerce",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814553",
+      "location": "NY, United States",
+      "country_code": "US"
+    },
+    "210814604": {
+      "title": "U.S. Private Bank - Lending Specialist - Vice President",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814604",
+      "location": "Denver, CO, United States",
+      "country_code": "US"
+    },
+    "210814653": {
+      "title": "Credit Support Analyst",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814653",
+      "location": "Plano, TX, United States",
+      "country_code": "US"
+    },
     "210707083": {
       "title": "Senior Home Lending Advisor, Boca Raton, Florida",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210707083",
@@ -295,7 +1213,7 @@
       "country_code": "US"
     },
     "210764720": {
-      "title": "Lead Credit Officer- Vice President",
+      "title": "Lead Credit Officer - Real Estate Credit Risk - Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764720",
       "location": "Chicago, IL, United States",
       "country_code": "US"
@@ -444,12 +1362,6 @@
       "location": "Chicago, IL, United States",
       "country_code": "US"
     },
-    "210786029": {
-      "title": "Lead Software Engineer - Pyspark, AWS, Python",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786029",
-      "location": "Pune, Maharashtra, India",
-      "country_code": "IN"
-    },
     "210786997": {
       "title": "Senior Lead Software Engineer - Java, Spring Boot, Python, PySpark, Databricks, AWS",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786997",
@@ -508,12 +1420,6 @@
       "title": "Vice President, Head of Balance Transfer Strategy",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793624",
       "location": "Wilmington, DE, United States",
-      "country_code": "US"
-    },
-    "210794487": {
-      "title": "Branch Manager - Maryland West Market",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794487",
-      "location": "Rockville, MD, United States",
       "country_code": "US"
     },
     "210794767": {
@@ -666,12 +1572,6 @@
       "location": "Wilmington, DE, United States",
       "country_code": "US"
     },
-    "210806526": {
-      "title": "Software Engineer III",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806526",
-      "location": "Plano, TX, United States",
-      "country_code": "US"
-    },
     "210806945": {
       "title": "1243523: Credit Support Analyst (LSCS05)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806945",
@@ -714,12 +1614,6 @@
       "location": "EDINBURGH, MIDLOTHIAN, United Kingdom",
       "country_code": "GB"
     },
-    "210808280": {
-      "title": "Head of JPMSE Anti-Money Laundering (AML) Investigations  - Executive Director (all genders)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808280",
-      "location": "Frankfurt a. Main, Germany",
-      "country_code": "DE"
-    },
     "210808544": {
       "title": "Experience Design Senior Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808544",
@@ -759,7 +1653,7 @@
     "210809514": {
       "title": "Technical Project Manager III",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809514",
-      "location": "Chicago, IL, United States",
+      "location": "Jersey City, NJ, United States",
       "country_code": "US"
     },
     "210809559": {
@@ -982,12 +1876,6 @@
       "title": "Senior Controls Associate - Offers & Shopping",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811953",
       "location": "Wilmington, DE, United States",
-      "country_code": "US"
-    },
-    "210811985": {
-      "title": "Lead Software Engineer - Java/Microservices/AWS",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811985",
-      "location": "Jersey City, NJ, United States",
       "country_code": "US"
     },
     "210811996": {
@@ -1692,12 +2580,6 @@
       "location": "Wilmington, DE, United States",
       "country_code": "US"
     },
-    "210813970": {
-      "title": "Branch Manager - Minnesota Northern Market",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813970",
-      "location": "Plymouth, MN, United States",
-      "country_code": "US"
-    },
     "210813975": {
       "title": "Lead Software Engineer - Java, Spring, Kafka",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813975",
@@ -1848,12 +2730,6 @@
       "location": "Scottsdale, AZ, United States",
       "country_code": "US"
     },
-    "210782285": {
-      "title": "Associate Banker, 30 Hours, San Joaquin East Area - Multiple locations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782285",
-      "location": "Modesto, CA, United States",
-      "country_code": "US"
-    },
     "210782972": {
       "title": "Associate Banker, 30 Hours, South Tarrant County, TX - Multiple Locations",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782972",
@@ -1863,7 +2739,7 @@
     "210783399": {
       "title": "Cash Management Consultant Senior",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783399",
-      "location": "Encino, CA, United States",
+      "location": "Pasadena, CA, United States",
       "country_code": "US"
     },
     "210786214": {
@@ -2172,12 +3048,6 @@
       "location": "Brooklyn, NY, United States",
       "country_code": "US"
     },
-    "210808151": {
-      "title": "Technology support III - vMware",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808151",
-      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
-      "country_code": "AR"
-    },
     "210808278": {
       "title": "Lead Software Engineer (Python, AWS, Spark/Flink) \u2013 Digital Personalization & Insights",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808278",
@@ -2200,12 +3070,6 @@
       "title": "U.S. Private Bank - United States - 2027 ReEntry Program",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809294",
       "location": "Chicago, IL, United States",
-      "country_code": "US"
-    },
-    "210809333": {
-      "title": "Business Analyst - Disputes",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809333",
-      "location": "Tampa, FL, United States",
       "country_code": "US"
     },
     "210809437": {
@@ -2231,12 +3095,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809483",
       "location": "Grass Valley, CA, United States",
       "country_code": "US"
-    },
-    "210809735": {
-      "title": "Lead Software Engineer - Java/Python Full stack",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809735",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
     },
     "210810007": {
       "title": "Relationship Banker - Garment Center - New York, NY",
@@ -2616,12 +3474,6 @@
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
     },
-    "210812676": {
-      "title": "Security Operations Senior Associate - Applied AI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812676",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
-    },
     "210812679": {
       "title": "Technical Implementation Analyst \u2013 Mexico",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812679",
@@ -2680,12 +3532,6 @@
       "title": "Branch Manager (New Build) - Centennial Blvd Independence - Independence, KY",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812969",
       "location": "Independence, KY, United States",
-      "country_code": "US"
-    },
-    "210812994": {
-      "title": "J.P. Morgan Wealth Management \u2013 Online Investing Workplace Strategies \u2013 Product Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812994",
-      "location": "New York, NY, United States",
       "country_code": "US"
     },
     "210813007": {
@@ -2797,7 +3643,7 @@
       "country_code": "IN"
     },
     "210813208": {
-      "title": "Loan Origination SpecialistIII (LSLO03)",
+      "title": "Loan Origination Specialist III (LSLO03)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813208",
       "location": "Chicago, IL, United States",
       "country_code": "US"
@@ -3156,12 +4002,6 @@
       "location": "Naperville, IL, United States",
       "country_code": "US"
     },
-    "210782634": {
-      "title": "Wealth Management, Derivatives Risk Management, Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782634",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
     "210782902": {
       "title": "Lead Software Engineer - Data and Payments Data Platform",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782902",
@@ -3251,18 +4091,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795389",
       "location": "LONDON, United Kingdom",
       "country_code": "GB"
-    },
-    "210795474": {
-      "title": "Credit Card Fraud Specialist I Bilingual English and Spanish Required",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795474",
-      "location": "Heathrow, FL, United States",
-      "country_code": "US"
-    },
-    "210795870": {
-      "title": "Credit Card Fraud Specialist I",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795870",
-      "location": "Heathrow, FL, United States",
-      "country_code": "US"
     },
     "210796116": {
       "title": "Software Engineer III - Data & Python",
@@ -3372,12 +4200,6 @@
       "location": "Tempe, AZ, United States",
       "country_code": "US"
     },
-    "210801385": {
-      "title": "Lead Software Engineer",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801385",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
     "210801557": {
       "title": "Associate Relationship Banker - Capitola Branch - Capitola, CA",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801557",
@@ -3474,12 +4296,6 @@
       "location": "Brooklyn, NY, United States",
       "country_code": "US"
     },
-    "210804463": {
-      "title": "Commercial Banker - Emerging Middle Market Banking - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804463",
-      "location": "Chicago, IL, United States",
-      "country_code": "US"
-    },
     "210804838": {
       "title": "Campaign Manager - Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804838",
@@ -3534,12 +4350,6 @@
       "location": "NY, United States",
       "country_code": "US"
     },
-    "210805856": {
-      "title": "Sr Lead Software Engineer - AI Agents",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805856",
-      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
-      "country_code": "AR"
-    },
     "210805892": {
       "title": "Software Engineer III (Full-Stack Java/AWS)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805892",
@@ -3576,23 +4386,11 @@
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
     },
-    "210806758": {
-      "title": "Credit Card: Customer Service Account Specialist I",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806758",
-      "location": "Heathrow, FL, United States",
-      "country_code": "US"
-    },
     "210806762": {
       "title": "Product Delivery Manager \u2013 Supply Chain",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806762",
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
-    },
-    "210806829": {
-      "title": "Transactions Specialist I",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806829",
-      "location": "Chicago, IL, United States",
-      "country_code": "US"
     },
     "210806878": {
       "title": "Branch Manager - Georgia Northeast -  Flowery Branch, Georgia",
@@ -3646,12 +4444,6 @@
       "title": "Tax Reporting Operations Senior Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807864",
       "location": "Newark, DE, United States",
-      "country_code": "US"
-    },
-    "210808086": {
-      "title": "Merchant Disputes Account Supervisor",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808086",
-      "location": "Columbus, OH, United States",
       "country_code": "US"
     },
     "210808231": {
@@ -4128,12 +4920,6 @@
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
-    "210812813": {
-      "title": "EMEA Equity Flow Derivatives Product Control \u2013 Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812813",
-      "location": "LONDON, LONDON, United Kingdom",
-      "country_code": "GB"
-    },
     "210812823": {
       "title": "External Reporting - Analyst",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812823",
@@ -4162,12 +4948,6 @@
       "title": "2028 Global Investment Banking Summer Analyst Program - Los Angeles",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812896",
       "location": "Los Angeles, CA, United States",
-      "country_code": "US"
-    },
-    "210812910": {
-      "title": "Relationship Banker - Berea - Berea, OH",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812910",
-      "location": "Berea, OH, United States",
       "country_code": "US"
     },
     "210812922": {
@@ -4308,12 +5088,6 @@
       "location": "Wilmington, DE, United States",
       "country_code": "US"
     },
-    "210813207": {
-      "title": "Experience Design Specialist - Executive Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813207",
-      "location": "LONDON, United Kingdom",
-      "country_code": "GB"
-    },
     "210813213": {
       "title": "Software Engineer III \u2013 Data Engineering & Data Design",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813213",
@@ -4429,7 +5203,7 @@
       "country_code": "US"
     },
     "210780832": {
-      "title": "Banker Associate - Commercial Bank \u2013 Associate",
+      "title": "Banker Associate - Emerging Middle Market \u2013 Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780832",
       "location": "Houston, TX, United States",
       "country_code": "US"
@@ -4494,12 +5268,6 @@
       "location": "Mumbai, Maharashtra, India",
       "country_code": "IN"
     },
-    "210790863": {
-      "title": "Finance & Business Management - Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790863",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
     "210791927": {
       "title": "Senior Home Lending Advisor - Flushing MI",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791927",
@@ -4560,12 +5328,6 @@
       "location": "New York, NY, United States",
       "country_code": "US"
     },
-    "210798463": {
-      "title": "Asset Management - Product Owner - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798463",
-      "location": "Brooklyn, NY, United States",
-      "country_code": "US"
-    },
     "210799177": {
       "title": "Fund Accounting Client Service Manager - Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799177",
@@ -4618,12 +5380,6 @@
       "title": "Commercial & Investment Bank - Wholesale Credit Risk - Analyst",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802555",
       "location": "Houston, TX, United States",
-      "country_code": "US"
-    },
-    "210802740": {
-      "title": "Digital Account Opening - Product, Senior Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802740",
-      "location": "Columbus, OH, United States",
       "country_code": "US"
     },
     "210803058": {
@@ -4872,12 +5628,6 @@
       "location": "Chicago, IL, United States",
       "country_code": "US"
     },
-    "210811288": {
-      "title": "Associate Relationship Banker - Georgia Ave - Washington DC",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811288",
-      "location": "Washington, DC, United States",
-      "country_code": "US"
-    },
     "210811348": {
       "title": "Senior Executive Admin",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811348",
@@ -5110,12 +5860,6 @@
       "title": "Branch Manager  - Greater Maryland Market  - Reisterstown, Maryland",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812477",
       "location": "Reisterstown, MD, United States",
-      "country_code": "US"
-    },
-    "210812478": {
-      "title": "Branch Manager  - Greater Maryland Market - Elkridge Maryland",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812478",
-      "location": "Elkridge, MD, United States",
       "country_code": "US"
     },
     "210812483": {
@@ -5526,12 +6270,6 @@
       "location": "Warszawa, Mazowieckie, Poland",
       "country_code": "PL"
     },
-    "210807106": {
-      "title": "Latin-American and Canada Resiliency Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807106",
-      "location": "Ciudad Aut\u00f3noma de Buenos Aires, Argentina",
-      "country_code": "AR"
-    },
     "210807427": {
       "title": "Associate - Control Manager, Internal Controls",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807427",
@@ -5657,12 +6395,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810797",
       "location": "Mexico",
       "country_code": "MX"
-    },
-    "210810805": {
-      "title": "Part Time (30 Hours) Associate Banker, Princeton Branch, Princeton, NJ",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810805",
-      "location": "Princeton, NJ, United States",
-      "country_code": "US"
     },
     "210810807": {
       "title": "Drive the Future Program for Students - Legal (Part-time)",
@@ -5982,12 +6714,6 @@
       "location": "Seattle, WA, United States",
       "country_code": "US"
     },
-    "210797938": {
-      "title": "Account Specialist I \u2013 Lease End Consulting",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797938",
-      "location": "Metro Manila, National Capital Region, Philippines",
-      "country_code": "PH"
-    },
     "210799137": {
       "title": "Technology Risk Engagement Lead, Regulatory Engagement",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799137",
@@ -6123,12 +6849,6 @@
     "210811668": {
       "title": "GFCC Detect/Report Specialist - IV (AML - Transaction Monitoring)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811668",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
-    },
-    "210811675": {
-      "title": "GFCC Detect/Report Specialist - IV (AML - Transaction Monitoring)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811675",
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
     },
@@ -6426,12 +7146,6 @@
       "location": "Hyderabad, Telangana, India",
       "country_code": "IN"
     },
-    "210803754": {
-      "title": "Analytics Solutions Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803754",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
     "210803872": {
       "title": "Associate Banker, 30 Hours, Jacksonville, FL - St Johns Towncenter Branch",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803872",
@@ -6443,12 +7157,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804649",
       "location": "Metro Manila, National Capital Region, Philippines",
       "country_code": "PH"
-    },
-    "210805139": {
-      "title": "SONIC Product Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805139",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
     },
     "210807054": {
       "title": "X-Day Offensive Research (XOR) Vulnerability Researcher",
@@ -6496,12 +7204,6 @@
       "title": "Associate Banker, 40 Hours, Lawrence, MA - Lawrence Essex St Branch",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808961",
       "location": "Lawrence, MA, United States",
-      "country_code": "US"
-    },
-    "210808999": {
-      "title": "Senior Home Lending Advisor - New York, NY - Chinatown Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808999",
-      "location": "New York, NY, United States",
       "country_code": "US"
     },
     "210809144": {
@@ -6811,7 +7513,7 @@
       "country_code": "US"
     },
     "210812066": {
-      "title": "Branch Manager - Mtn Northern CO Market - Loveland, CO and Surrounding Area",
+      "title": "Branch Manager - Northern CO Market - Loveland, CO and Surrounding Area",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812066",
       "location": "Loveland, CO, United States",
       "country_code": "US"
@@ -7044,12 +7746,6 @@
       "location": "San Francisco, CA, United States",
       "country_code": "US"
     },
-    "210785893": {
-      "title": "Principal Software Engineer- Core AI Platform",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785893",
-      "location": "Seattle, WA, United States",
-      "country_code": "US"
-    },
     "210788157": {
       "title": "Asset Management - Fee Operations Analyst",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788157",
@@ -7109,12 +7805,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796416",
       "location": "Bengaluru, Karnataka, India",
       "country_code": "IN"
-    },
-    "210796772": {
-      "title": "Healthcare Leveraged Finance \u2013  Wholesale Credit Risk- Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796772",
-      "location": "Los Angeles, CA, United States",
-      "country_code": "US"
     },
     "210797077": {
       "title": "Lead Software Engineer (Java/AWS)",
@@ -7234,12 +7924,6 @@
       "title": "Lead Software Engineer- (Java Backend, AWS, AI Native)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806672",
       "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210806857": {
-      "title": "Transactions Specialist II - ATM Claims and Exceptions Team",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806857",
-      "location": "IN, United States",
       "country_code": "US"
     },
     "210807172": {
@@ -7402,12 +8086,6 @@
       "title": "Associate Banker, 30 Hours, Annapolis, Maryland - Annapolis Bay Ridge Road Branch",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809713",
       "location": "Annapolis, MD, United States",
-      "country_code": "US"
-    },
-    "210809829": {
-      "title": "Relationship Banker - Palm Aire - Pompano Beach, FL",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809829",
-      "location": "Pompano Beach, FL, United States",
       "country_code": "US"
     },
     "210809910": {
@@ -7662,12 +8340,6 @@
       "location": "Berlin, Germany",
       "country_code": "DE"
     },
-    "210811604": {
-      "title": "Branch Operations Lead - Norristown, PA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811604",
-      "location": "Norristown, PA, United States",
-      "country_code": "US"
-    },
     "210811609": {
       "title": "Project Manager - Global Futures & Derivatives Clearing Product Control - Associate",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811609",
@@ -7756,12 +8428,6 @@
       "title": "AI Product Owner - Wholesale Credit Risk - Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811760",
       "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210811774": {
-      "title": "Business Relationship Manager I-Officer",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811774",
-      "location": "North Andover, MA, United States",
       "country_code": "US"
     },
     "210811807": {
@@ -7878,12 +8544,6 @@
       "location": "Binghamton, NY, United States",
       "country_code": "US"
     },
-    "210812011": {
-      "title": "J.P. Morgan Wealth Management - Private Client Advisor in Licensing - Baldwin, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812011",
-      "location": "Baldwin, NY, United States",
-      "country_code": "US"
-    },
     "210812016": {
       "title": "Treasury Management Officer - Healthcare Services - Executive Director",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812016",
@@ -7943,12 +8603,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210713309",
       "location": "Chicago, IL, United States",
       "country_code": "US"
-    },
-    "210737199": {
-      "title": "Lead Software Engineer - AWS",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210737199",
-      "location": "Dublin, Ireland",
-      "country_code": "IE"
     },
     "210746515": {
       "title": "J.P. Morgan Wealth Management - Private Client Advisor - Northbrook, IL",
@@ -8262,12 +8916,6 @@
       "location": "NY, United States",
       "country_code": "US"
     },
-    "210802568": {
-      "title": "Associate Banker, 20 Hours, Benbrook, TX - Benbrook Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802568",
-      "location": "Fort Worth, TX, United States",
-      "country_code": "US"
-    },
     "210803513": {
       "title": "Community Manager - Multi-Territory - Hilton Head Island, SC",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803513",
@@ -8351,654 +8999,6 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806769",
       "location": "BOURNEMOUTH, DORSET, United Kingdom",
       "country_code": "GB"
-    },
-    "210806831": {
-      "title": "Sr. Lead Software Engineer- Full Stack/Java/Python/AWS/Rea",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806831",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210806898": {
-      "title": "Client Operations Specialist",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806898",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210806941": {
-      "title": "Lead Technical Program Manager",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806941",
-      "location": "LONDON, United Kingdom",
-      "country_code": "GB"
-    },
-    "210807165": {
-      "title": "Programa de Est\u00e1gio Brasil (Drive The Future): Ciclo de Mar\u00e7o/27 - Front Office Roles",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807165",
-      "location": "Brazil",
-      "country_code": "BR"
-    },
-    "210807178": {
-      "title": "Private Client Banker - Waltham North, MA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807178",
-      "location": "Waltham, MA, United States",
-      "country_code": "US"
-    },
-    "210807939": {
-      "title": "Programa de Est\u00e1gio Brasil (Drive The Future): Ciclo de Mar\u00e7o/27 - Corporate Roles",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807939",
-      "location": "Brazil",
-      "country_code": "BR"
-    },
-    "210807951": {
-      "title": "Communications Senior Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807951",
-      "location": "Wilmington, DE, United States",
-      "country_code": "US"
-    },
-    "210807956": {
-      "title": "Programa de Est\u00e1gio Brasil (Drive The Future): Ciclo de Mar\u00e7o/27 - Finance & Operations Roles",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807956",
-      "location": "Brazil",
-      "country_code": "BR"
-    },
-    "210807965": {
-      "title": "Programa de Est\u00e1gio Brasil (Drive The Future): Ciclo de Mar\u00e7o/27 - Technology Roles",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807965",
-      "location": "Brazil",
-      "country_code": "BR"
-    },
-    "210808007": {
-      "title": "Software Engineer III - QA Automation with development exp",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808007",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210808050": {
-      "title": "Lead Software Engineer- Python Full Stack",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808050",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210808109": {
-      "title": "Branch Manager - North Dallas County Market - Dallas, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808109",
-      "location": "Dallas, TX, United States",
-      "country_code": "US"
-    },
-    "210808236": {
-      "title": "Technical Product Manager - Email Client Apps & Services - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808236",
-      "location": "LONDON, LONDON, United Kingdom",
-      "country_code": "GB"
-    },
-    "210808291": {
-      "title": "J.P. Morgan Wealth Management - Private Client Advisor in Licensing - Vernon Hills",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808291",
-      "location": "Vernon Hills, IL, United States",
-      "country_code": "US"
-    },
-    "210808300": {
-      "title": "Data Governance Lead-Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808300",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210808385": {
-      "title": "KYC Quality Assurance & Testing Manager \u2013 Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808385",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210808419": {
-      "title": "Quantitative Trading & Research - Algorithmic Execution - Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808419",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210808695": {
-      "title": "Product Sales Specialist [Multiple Positions Available]",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808695",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210808746": {
-      "title": "Director of Software Engineering - DevOps Lead,  Payments",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808746",
-      "location": "Palo Alto, CA, United States",
-      "country_code": "US"
-    },
-    "210808802": {
-      "title": "Principal Architect: Asset Management",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808802",
-      "location": "Plano, TX, United States",
-      "country_code": "US"
-    },
-    "210808818": {
-      "title": "Commercial & Investment Bank - Applied Artificial Intelligence & Machine Learning - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808818",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210808935": {
-      "title": "2027 Chase Leadership Development Program \u2014 Full-Time Analyst (Winter Cohort) Consumer & Community Banking Communications Focused - (NY Metro & Columbus)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808935",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210809015": {
-      "title": "Digital Asset Manager - Product Manager, Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809015",
-      "location": "Wilmington, DE, United States",
-      "country_code": "US"
-    },
-    "210809056": {
-      "title": "Lead Cloud Platform Engineering-Python / AWS",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809056",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210809213": {
-      "title": "Lead Software Engineer - Builder",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809213",
-      "location": "OH, United States",
-      "country_code": "US"
-    },
-    "210809247": {
-      "title": "Algorithmic Trading - Execution Consulting - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809247",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210809264": {
-      "title": "Part Time (30 Hours) Associate Banker, Binghamton Vestal Parkway Branch, Vestal, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809264",
-      "location": "Vestal, NY, United States",
-      "country_code": "US"
-    },
-    "210809358": {
-      "title": "Associate Banker, 30 Hours, Brunswick, OH - Brunswick Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809358",
-      "location": "Brunswick, OH, United States",
-      "country_code": "US"
-    },
-    "210809388": {
-      "title": "Associate Banker Floating, 40 Hours, OH COLUMBUS CENTRAL EAST",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809388",
-      "location": "Bexley, OH, United States",
-      "country_code": "US"
-    },
-    "210809406": {
-      "title": "Treasury Sales Group Manager - Commercial Term Lending - Executive Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809406",
-      "location": "Chicago, IL, United States",
-      "country_code": "US"
-    },
-    "210809497": {
-      "title": "Finance & Business Management",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809497",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210809664": {
-      "title": "Lead Software Engineer - Python/React",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809664",
-      "location": "Houston, TX, United States",
-      "country_code": "US"
-    },
-    "210809672": {
-      "title": "Programa de Est\u00e1gio Brasil (Drive The Future): Ciclo de Mar\u00e7o/27  \u2013 PcD (Pessoas com Defici\u00eancia).",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809672",
-      "location": "Brazil",
-      "country_code": "BR"
-    },
-    "210809852": {
-      "title": "Executive Administrative Assistant",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809852",
-      "location": "Chicago, IL, United States",
-      "country_code": "US"
-    },
-    "210809932": {
-      "title": "Relationship Banker - North Sacramento Market - Sacramento, CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809932",
-      "location": "Sacramento, CA, United States",
-      "country_code": "US"
-    },
-    "210810023": {
-      "title": "Part Time (20 Hours) Associate Banker, Uptown Minneapolis Branch, Minneapolis, MN",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810023",
-      "location": "Minneapolis, MN, United States",
-      "country_code": "US"
-    },
-    "210810052": {
-      "title": "Software Engineer III- Python, Databricks",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810052",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210810075": {
-      "title": "Senior lead Software Engineer Cloud Platforms",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810075",
-      "location": "Jersey City, NJ, United States",
-      "country_code": "US"
-    },
-    "210810133": {
-      "title": "Associate Banker, 40 Hours, Boerne, TX - Lemon Creek Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810133",
-      "location": "Boerne, TX, United States",
-      "country_code": "US"
-    },
-    "210810141": {
-      "title": "Branch Operations Lead - Zionsville Branch - Zionsville, IN - Indy Northwest",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810141",
-      "location": "Zionsville, IN, United States",
-      "country_code": "US"
-    },
-    "210810155": {
-      "title": "Part Time (30 Hours) Associate Banker, Bay Pkwy and 67th St Branch, Brooklyn, NY Bilingual Cantonese Required",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810155",
-      "location": "Brooklyn, NY, United States",
-      "country_code": "US"
-    },
-    "210810156": {
-      "title": "Debit Card Inventory Management & Operations - Product, Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810156",
-      "location": "Westerville, OH, United States",
-      "country_code": "US"
-    },
-    "210810197": {
-      "title": "Branch Manager - Bedford Harwood Branch - Bedford, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810197",
-      "location": "Bedford, TX, United States",
-      "country_code": "US"
-    },
-    "210810222": {
-      "title": "Associate Relationship Banker - Foley - Foley, AL",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810222",
-      "location": "Foley, AL, United States",
-      "country_code": "US"
-    },
-    "210810228": {
-      "title": "Trading Services Specialist IV",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810228",
-      "location": "Newark, DE, United States",
-      "country_code": "US"
-    },
-    "210810317": {
-      "title": "Treasury Regional Analytics \u2013 Executive Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810317",
-      "location": "Warszawa, Mazowieckie, Poland",
-      "country_code": "PL"
-    },
-    "210810320": {
-      "title": "Performance Marketing Analytics Solution Senior Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810320",
-      "location": "Wilmington, DE, United States",
-      "country_code": "US"
-    },
-    "210810336": {
-      "title": "Senior Associate - Platform Management & Data Operations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810336",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810353": {
-      "title": "Workplace Solutions - Assistant General Counsel",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810353",
-      "location": "Dublin, Ireland",
-      "country_code": "IE"
-    },
-    "210810362": {
-      "title": "Manager Research and Intelligence Equity Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810362",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810376": {
-      "title": "Control Manager - Program - Controls Room \u2013 Program Management & Governance Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810376",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810435": {
-      "title": "Business Relationship Manager Senior - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810435",
-      "location": "Miamisburg, OH, United States",
-      "country_code": "US"
-    },
-    "210810470": {
-      "title": "Lead Software Engineer - Java, React, Cloud",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810470",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
-    },
-    "210810489": {
-      "title": "Software Engineer III -Java, React, Cloud",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810489",
-      "location": "Hyderabad, Telangana, India",
-      "country_code": "IN"
-    },
-    "210810495": {
-      "title": "2027 Chase Leadership Development Program \u2014 Full-Time Analyst (Winter Cohort) Consumer & Community Banking Consumer Bank Financial Product Focused - (NY Metro & Columbus)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810495",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210810511": {
-      "title": "Associate Relationship Banker - Cardiff By The Sea Branch - Cardiff By The Sea, CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810511",
-      "location": "Cardiff By The Sea, CA, United States",
-      "country_code": "US"
-    },
-    "210810549": {
-      "title": "Relationship Banker - Buena Park Valley View St - Buena Park CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810549",
-      "location": "Buena Park, CA, United States",
-      "country_code": "US"
-    },
-    "210810555": {
-      "title": "Sr. Lead Software Engineer - Builder",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810555",
-      "location": "OH, United States",
-      "country_code": "US"
-    },
-    "210810557": {
-      "title": "Part Time (20 Hours) Associate Banker, Scottsville Branch, Scottsville, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810557",
-      "location": "Scottsville, NY, United States",
-      "country_code": "US"
-    },
-    "210810584": {
-      "title": "Executive Director, Cross Firm Partnerships - Chase Media Solutions",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810584",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210810609": {
-      "title": "Private Client Banker - Keller Pkwy, Keller, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810609",
-      "location": "Keller, TX, United States",
-      "country_code": "US"
-    },
-    "210810626": {
-      "title": "Associate Banker, 40 Hours, Pittsburgh, PA - Market Square Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810626",
-      "location": "Pittsburgh, PA, United States",
-      "country_code": "US"
-    },
-    "210810627": {
-      "title": "Associate Banker, 30 Hours, Corsicana, TX - Corsicana Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810627",
-      "location": "Corsicana, TX, United States",
-      "country_code": "US"
-    },
-    "210810709": {
-      "title": "Consumer Banking - Product Delivery Manager, Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810709",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210810728": {
-      "title": "Lead Software Engineer - PL/SQL, Postgres Developer",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810728",
-      "location": "Bengaluru, Karnataka, India",
-      "country_code": "IN"
-    },
-    "210810734": {
-      "title": "Corporate Risk \u2013 APAC Risk Control Management \u2013 Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810734",
-      "location": "Singapore",
-      "country_code": "SG"
-    },
-    "210810735": {
-      "title": "Fund Servicing Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810735",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810746": {
-      "title": "Global Markets Structuring - FICC - Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810746",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810752": {
-      "title": "AI Delivery & Business Value Manager, Vice President - CIB",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810752",
-      "location": "LONDON, LONDON, United Kingdom",
-      "country_code": "GB"
-    },
-    "210810756": {
-      "title": "Associate - Business Associate, International Regulatory Projects",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810756",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210810763": {
-      "title": "Associate Banker, 40 Hours, Warren, OH - Champion Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810763",
-      "location": "Warren, OH, United States",
-      "country_code": "US"
-    },
-    "210810766": {
-      "title": "Branch Operations Lead  - Downtown Kalamazoo - Kalamazoo, MI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810766",
-      "location": "Kalamazoo, MI, United States",
-      "country_code": "US"
-    },
-    "210810774": {
-      "title": "Assistant Branch Manager - Sagamore - Lafayette, IN",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810774",
-      "location": "Lafayette, IN, United States",
-      "country_code": "US"
-    },
-    "210810780": {
-      "title": "Data Scientist [Multiple Positions Available]",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810780",
-      "location": "Jacksonville, FL, United States",
-      "country_code": "US"
-    },
-    "210810870": {
-      "title": "Credit Card Collections Specialist I",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810870",
-      "location": "Heathrow, FL, United States",
-      "country_code": "US"
-    },
-    "210810892": {
-      "title": "Relationship Banker - Knightsville - Summerville, SC",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810892",
-      "location": "Mount Pleasant, SC, United States",
-      "country_code": "US"
-    },
-    "210810920": {
-      "title": "2027 Global Private Bank Advisor Program - Full-time - Madrid",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810920",
-      "location": "Madrid, Madrid, Spain",
-      "country_code": "ES"
-    },
-    "210810935": {
-      "title": "Associate Banker, 20 Hours, Lancaster, OH - Lancaster Downtown Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810935",
-      "location": "Lancaster, OH, United States",
-      "country_code": "US"
-    },
-    "210810941": {
-      "title": "Consumer and Community Banking - Product/Strategy/Project Manager/Program Manager - United States - 2027 ReEntry Program",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810941",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210810983": {
-      "title": "Part Time (20 Hour) Associate Banker - (New Build) Wallbrook Branch - Rolesville, NC",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810983",
-      "location": "Raleigh, NC, United States",
-      "country_code": "US"
-    },
-    "210810998": {
-      "title": "Private Client Banker-North Dallas Market , Dallas, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810998",
-      "location": "Richardson, TX, United States",
-      "country_code": "US"
-    },
-    "210811004": {
-      "title": "Private Client Banker - East Towne Branch - Madison, WI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811004",
-      "location": "Madison, WI, United States",
-      "country_code": "US"
-    },
-    "210811025": {
-      "title": "Global Real Estate Controllers, Accounting Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811025",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210811038": {
-      "title": "Data Management Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811038",
-      "location": "New York, NY, United States",
-      "country_code": "US"
-    },
-    "210811104": {
-      "title": "Administrative Assistant, Commercial & Investment Bank",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811104",
-      "location": "Singapore, Singapore",
-      "country_code": "SG"
-    },
-    "210811174": {
-      "title": "Part Time (30 Hour) - Associate Banker - (New Build) Conway Branch - Conway, SC",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811174",
-      "location": "Conway, SC, United States",
-      "country_code": "US"
-    },
-    "210811189": {
-      "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811189",
-      "location": "LONDON, LONDON, United Kingdom",
-      "country_code": "GB"
-    },
-    "210811206": {
-      "title": "Private Client Banker- Central Texas Market - Georgetown, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811206",
-      "location": "Georgetown, TX, United States",
-      "country_code": "US"
-    },
-    "210811215": {
-      "title": "Senior Associate - Corporate Tax Compliance",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811215",
-      "location": "OH, United States",
-      "country_code": "US"
-    },
-    "210811228": {
-      "title": "Relationship Banker - Northern AZ Market - Sedona/Verde Valley, AZ",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811228",
-      "location": "Sedona, AZ, United States",
-      "country_code": "US"
-    },
-    "210811253": {
-      "title": "Relationship Banker- Payson Branch-  Payson, AZ",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811253",
-      "location": "Payson, AZ, United States",
-      "country_code": "US"
-    },
-    "210811257": {
-      "title": "Associate Banker, 30 Hours, Springboro, OH - Springboro Branch",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811257",
-      "location": "Springboro, OH, United States",
-      "country_code": "US"
-    },
-    "210811272": {
-      "title": "Branch Operational Lead - Wisconsin North - West Bend, WI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811272",
-      "location": "West Bend, WI, United States",
-      "country_code": "US"
-    },
-    "210811274": {
-      "title": "Vice President, Relationship Manager (High-Net-Worth) - JPMorgan Private Client - Boca, FL",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811274",
-      "location": "Boca Raton, FL, United States",
-      "country_code": "US"
-    },
-    "210811276": {
-      "title": "Relationship Banker- East Valley- Gilbert, AZ",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811276",
-      "location": "Gilbert, AZ, United States",
-      "country_code": "US"
-    },
-    "210811291": {
-      "title": "Vice President, Relationship Manager (High-Net-Worth) - JPMorgan Private Client - Los Angeles",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811291",
-      "location": "Los Angeles, CA, United States",
-      "country_code": "US"
-    },
-    "210811301": {
-      "title": "Corporate & Investment Bank Events Management Operations Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811301",
-      "location": "Columbus, OH, United States",
-      "country_code": "US"
-    },
-    "210811303": {
-      "title": "J.P. Morgan Wealth Management \u2013 Private Client Advisor - Dallas, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811303",
-      "location": "Dallas, TX, United States",
-      "country_code": "US"
-    },
-    "210811309": {
-      "title": "Relationship Banker - Detroit Metro East Market - Roseville, MI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811309",
-      "location": "Roseville, MI, United States",
-      "country_code": "US"
-    },
-    "210811310": {
-      "title": "Relationship Banker - Detroit Metro East Market - Sterling Heights, MI",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811310",
-      "location": "Sterling Heights, MI, United States",
-      "country_code": "US"
-    },
-    "210811312": {
-      "title": "Relationship  Banker - Austin Central Market - Austin ,TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811312",
-      "location": "Austin, TX, United States",
-      "country_code": "US"
-    },
-    "210811340": {
-      "title": "Branch Operations Lead - Austin South/Austin Central Markets- Austin, TX",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811340",
-      "location": "Austin, TX, United States",
-      "country_code": "US"
-    },
-    "210811365": {
-      "title": "Private Client Banker - South San Jose Market - San Jose, CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811365",
-      "location": "San Jose, CA, United States",
-      "country_code": "US"
-    },
-    "210811405": {
-      "title": "Relationship Banker - Marysville E St Branch - Marysville, CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811405",
-      "location": "Marysville, CA, United States",
-      "country_code": "US"
-    },
-    "210811431": {
-      "title": "Relationship Banker - E 4th Ave and EL Camino Real Branch - San Mateo, CA",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811431",
-      "location": "San Mateo, CA, United States",
-      "country_code": "US"
-    },
-    "210811444": {
-      "title": "Coaching for Impact -Business Banking-Area Manager - Executive Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811444",
-      "location": "Des Moines, IA, United States",
-      "country_code": "US"
-    },
-    "210811535": {
-      "title": "Analyst / Associate - Office of Senior Country Business Manager/COO India",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811535",
-      "location": "Mumbai, Maharashtra, India",
-      "country_code": "IN"
-    },
-    "210811539": {
-      "title": "Associate, Asia Pacific Government Relations (Corporate Responsibility)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811539",
-      "location": "Hong Kong",
-      "country_code": "HK"
     }
   },
   "PJT Partners": {
@@ -13671,6 +13671,18 @@
     }
   },
   "Amazon": {
+    "10620881": {
+      "title": "Instock Manager III - AMZ10556871",
+      "url": "https://www.amazon.jobs/en/jobs/10620881/instock-manager-iii-amz10556871",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
+    "10621465": {
+      "title": "Financial Analyst II, LATAM Stores Accounting Team",
+      "url": "https://www.amazon.jobs/en/jobs/10621465/financial-analyst-ii-latam-stores-accounting-team",
+      "location": "Mexico City, Mexico City, MEX",
+      "country_code": "MEX"
+    },
     "10620079": {
       "title": "Speed Analyst, EU Same Day- Speed Planning",
       "url": "https://www.amazon.jobs/en/jobs/10620079/speed-analyst-eu-same-day-speed-planning",
@@ -13701,6 +13713,12 @@
       "location": "Mumbai, Maharashtra, IND",
       "country_code": "IND"
     },
+    "10621268": {
+      "title": "Senior Payroll Analyst - Spain, Payroll",
+      "url": "https://www.amazon.jobs/en/jobs/10621268/senior-payroll-analyst-spain-payroll",
+      "location": "Prague, Prague, CZE",
+      "country_code": "CZE"
+    },
     "10618921": {
       "title": "Financial Analyst III (AMZ1532004)",
       "url": "https://www.amazon.jobs/en/jobs/10618921/financial-analyst-iii-amz1532004",
@@ -13719,6 +13737,12 @@
       "location": "Bellevue, Washington, USA",
       "country_code": "USA"
     },
+    "10621323": {
+      "title": "Regulatory & Labeling Compliance Analyst, Product Compliance & Nutrition, Worldwide Grocery Stores ",
+      "url": "https://www.amazon.jobs/en/jobs/10621323/regulatory-labeling-compliance-analyst-product-compliance-nutrition-worldwide-grocery-stores",
+      "location": "Austin, Texas, USA",
+      "country_code": "USA"
+    },
     "10618743": {
       "title": "Physical SOC Analyst, Strategic Security Design and Operations (SSDO)",
       "url": "https://www.amazon.jobs/en/jobs/10618743/physical-soc-analyst-strategic-security-design-and-operations-ssdo",
@@ -13730,6 +13754,24 @@
       "url": "https://www.amazon.jobs/en/jobs/10617612/transport-performance-analyst-eu-amxl-xloc",
       "location": "Barcelona, Catalonia, ESP",
       "country_code": "ESP"
+    },
+    "10620821": {
+      "title": "AML Compliance Analyst with Italian, KYC",
+      "url": "https://www.amazon.jobs/en/jobs/10620821/aml-compliance-analyst-with-italian-kyc",
+      "location": "IRL",
+      "country_code": "IRL"
+    },
+    "10620822": {
+      "title": "AML Compliance Analyst with French, KYC",
+      "url": "https://www.amazon.jobs/en/jobs/10620822/aml-compliance-analyst-with-french-kyc",
+      "location": "IRL",
+      "country_code": "IRL"
+    },
+    "10620824": {
+      "title": "AML Compliance Analyst with German, KYC",
+      "url": "https://www.amazon.jobs/en/jobs/10620824/aml-compliance-analyst-with-german-kyc",
+      "location": "IRL",
+      "country_code": "IRL"
     },
     "10617664": {
       "title": "Data Engineer II - AMZ27252.1",
@@ -13748,6 +13790,12 @@
       "url": "https://www.amazon.jobs/en/jobs/10617129/financial-analyst-iii-amz26268-2",
       "location": "Dallas, Texas, USA",
       "country_code": "USA"
+    },
+    "10620826": {
+      "title": "AML Compliance Analyst [CHN], KYC",
+      "url": "https://www.amazon.jobs/en/jobs/10620826/aml-compliance-analyst-chn-kyc",
+      "location": "IRL",
+      "country_code": "IRL"
     },
     "10619526": {
       "title": "Business Analyst, Amazon Customer Service",
@@ -13803,12 +13851,6 @@
       "location": "Hyderabad, Telangana, IND",
       "country_code": "IND"
     },
-    "10615380": {
-      "title": "Senior Indirect Tax Analyst, Taxonomy",
-      "url": "https://www.amazon.jobs/en/jobs/10615380/senior-indirect-tax-analyst-taxonomy",
-      "location": "Barcelona, Catalonia, ESP",
-      "country_code": "ESP"
-    },
     "10619034": {
       "title": "Sr.FinOps Analyst -AP, AP - Expense Audit Team",
       "url": "https://www.amazon.jobs/en/jobs/10619034/sr-finops-analyst-ap-ap-expense-audit-team",
@@ -13861,6 +13903,12 @@
       "title": "Business Analyst III - AMZ10564071",
       "url": "https://www.amazon.jobs/en/jobs/10614931/business-analyst-iii-amz10564071",
       "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
+    "10621317": {
+      "title": "Financial Analyst II, Ops Finance North America-COGS",
+      "url": "https://www.amazon.jobs/en/jobs/10621317/financial-analyst-ii-ops-finance-north-america-cogs",
+      "location": "Bellevue, Washington, USA",
       "country_code": "USA"
     },
     "10616218": {
@@ -14091,6 +14139,12 @@
       "location": "Nashville, Tennessee, USA",
       "country_code": "USA"
     },
+    "10614373": {
+      "title": "Senior Financial Analyst, WW Promotions & Events",
+      "url": "https://www.amazon.jobs/en/jobs/10614373/senior-financial-analyst-ww-promotions-events",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
     "10608874": {
       "title": "Financial Analyst III - AMZ10564135",
       "url": "https://www.amazon.jobs/en/jobs/10608874/financial-analyst-iii-amz10564135",
@@ -14102,12 +14156,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10611103/sr-financial-analyst-studios-opex-amazon-mgm-studios-finance",
       "location": "Culver City, California, USA",
       "country_code": "USA"
-    },
-    "10611080": {
-      "title": "Quality Analyst II, Flex Investigations and Offboarding",
-      "url": "https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding",
-      "location": "Hyderabad, Telangana, IND",
-      "country_code": "IND"
     },
     "10608599": {
       "title": "Senior Finance Operations Analyst, Global Accounts Receivable - Cash Application",
@@ -14313,6 +14361,12 @@
       "location": "Seattle, Washington, USA",
       "country_code": "USA"
     },
+    "10621167": {
+      "title": "Senior Financial Analyst, US Nonsort, Labor Strategy",
+      "url": "https://www.amazon.jobs/en/jobs/10621167/senior-financial-analyst-us-nonsort-labor-strategy",
+      "location": "Bellevue, Washington, USA",
+      "country_code": "USA"
+    },
     "10611488": {
       "title": "Intelligence Analyst, Europe & MENA, Global Security Intelligence",
       "url": "https://www.amazon.jobs/en/jobs/10611488/intelligence-analyst-europe-mena-global-security-intelligence",
@@ -14337,17 +14391,23 @@
       "location": "Bellevue, Washington, USA",
       "country_code": "USA"
     },
+    "10603999": {
+      "title": "Sr. Forecast Analyst, Amazon Customer Service ",
+      "url": "https://www.amazon.jobs/en/jobs/10603999/sr-forecast-analyst-amazon-customer-service",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
+    "10604001": {
+      "title": "Sr. Forecast Analyst, Amazon Customer Service ",
+      "url": "https://www.amazon.jobs/en/jobs/10604001/sr-forecast-analyst-amazon-customer-service",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
     "10607083": {
       "title": "Senior Financial Analyst, Prime Video Accounting",
       "url": "https://www.amazon.jobs/en/jobs/10607083/senior-financial-analyst-prime-video-accounting",
       "location": "London, England, GBR",
       "country_code": "GBR"
-    },
-    "10607784": {
-      "title": "Inventory Analyst, Leo",
-      "url": "https://www.amazon.jobs/en/jobs/10607784/inventory-analyst-leo",
-      "location": "Kirkland, Washington, USA",
-      "country_code": "USA"
     },
     "10603685": {
       "title": "Tax Analyst III - AMZ10007.13",
@@ -14649,12 +14709,6 @@
       "location": "Bratislava, Bratislavsk\u00fd kraj, SVK",
       "country_code": "SVK"
     },
-    "10601948": {
-      "title": "Compliance Analyst, Safety Monitoring, NAST Compliance",
-      "url": "https://www.amazon.jobs/en/jobs/10601948/compliance-analyst-safety-monitoring-nast-compliance",
-      "location": "Nashville, Tennessee, USA",
-      "country_code": "USA"
-    },
     "10607188": {
       "title": "Portfolio Manager- LAX, GREF - Global Real Estate & Facilities",
       "url": "https://www.amazon.jobs/en/jobs/10607188/portfolio-manager-lax-gref-global-real-estate-facilities",
@@ -14781,12 +14835,6 @@
       "location": "Sydney, New South Wales, AUS",
       "country_code": "AUS"
     },
-    "10597409": {
-      "title": "Senior Business Intelligence Engineer, Amazon Leo",
-      "url": "https://www.amazon.jobs/en/jobs/10597409/senior-business-intelligence-engineer-amazon-leo",
-      "location": "Bellevue, Washington, USA",
-      "country_code": "USA"
-    },
     "10595610": {
       "title": "Compliance Analyst, Safety, NAST",
       "url": "https://www.amazon.jobs/en/jobs/10595610/compliance-analyst-safety-nast",
@@ -14823,12 +14871,6 @@
       "location": "New York, New York, USA",
       "country_code": "USA"
     },
-    "10602951": {
-      "title": "Content and Regulatory Analyst, AI and Content Abuse, Trust and Safety",
-      "url": "https://www.amazon.jobs/en/jobs/10602951/content-and-regulatory-analyst-ai-and-content-abuse-trust-and-safety",
-      "location": "Dublin, IRL",
-      "country_code": "IRL"
-    },
     "10596452": {
       "title": "Inventory Control & Quality Assurance Area Manager (m/w/d)",
       "url": "https://www.amazon.jobs/en/jobs/10596452/inventory-control-quality-assurance-area-manager-m-w-d",
@@ -14851,12 +14893,6 @@
       "title": "Senior Finance Analyst, Devices & Services, OPD finance headcount",
       "url": "https://www.amazon.jobs/en/jobs/10596594/senior-finance-analyst-devices-services-opd-finance-headcount",
       "location": "Sunnyvale, California, USA",
-      "country_code": "USA"
-    },
-    "10596597": {
-      "title": "Sr. Financial Analyst, Ring and Blink PL Finance",
-      "url": "https://www.amazon.jobs/en/jobs/10596597/sr-financial-analyst-ring-and-blink-pl-finance",
-      "location": "Hawthorne, California, USA",
       "country_code": "USA"
     },
     "10598505": {
@@ -15279,6 +15315,12 @@
       "location": "Seattle, Washington, USA",
       "country_code": "USA"
     },
+    "10591225": {
+      "title": "Finance Analyst, Advertising Finance",
+      "url": "https://www.amazon.jobs/en/jobs/10591225/finance-analyst-advertising-finance",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
     "10594483": {
       "title": "Business Analyst , Technology Fulfillment Services ",
       "url": "https://www.amazon.jobs/en/jobs/10594483/business-analyst-technology-fulfillment-services",
@@ -15488,6 +15530,12 @@
       "url": "https://www.amazon.jobs/en/jobs/10581270/business-intelligence-engineer-iii-orbit-capacity-planning-bi",
       "location": "Austin, Texas, USA",
       "country_code": "USA"
+    },
+    "10621548": {
+      "title": "Business Intelligence Engineer",
+      "url": "https://www.amazon.jobs/en/jobs/10621548/business-intelligence-engineer",
+      "location": "Hyderabad, Telangana, IND",
+      "country_code": "IND"
     },
     "10577490": {
       "title": "Data Engineer II - AMZ10595704",
@@ -15879,6 +15927,12 @@
       "location": "Culver City, California, USA",
       "country_code": "USA"
     },
+    "10567954": {
+      "title": "Sr. Forecast Analyst, Amazon Customer Service ",
+      "url": "https://www.amazon.jobs/en/jobs/10567954/sr-forecast-analyst-amazon-customer-service",
+      "location": "Seattle, Washington, USA",
+      "country_code": "USA"
+    },
     "10566037": {
       "title": "Manager III, Finance - AMZ10108410",
       "url": "https://www.amazon.jobs/en/jobs/10566037/manager-iii-finance-amz10108410",
@@ -16023,12 +16077,6 @@
       "location": "Seattle, Washington, USA",
       "country_code": "USA"
     },
-    "10573246": {
-      "title": "Programmatic Solutions Analyst, Amazon Ads",
-      "url": "https://www.amazon.jobs/en/jobs/10573246/programmatic-solutions-analyst-amazon-ads",
-      "location": "New York, New York, USA",
-      "country_code": "USA"
-    },
     "10560396": {
       "title": "Business Analyst Intern (6 months) - 2027",
       "url": "https://www.amazon.jobs/en/jobs/10560396/business-analyst-intern-6-months-2027",
@@ -16040,12 +16088,6 @@
       "url": "https://www.amazon.jobs/en/jobs/10566325/area-manager-icqa-inventory-control-and-quality-assurance-icqa-area-manager",
       "location": "Rovigo, Veneto, ITA",
       "country_code": "ITA"
-    },
-    "10577692": {
-      "title": "Sr. Sales Compensation Analyst, Ads Sales Incentives ",
-      "url": "https://www.amazon.jobs/en/jobs/10577692/sr-sales-compensation-analyst-ads-sales-incentives",
-      "location": "New York, New York, USA",
-      "country_code": "USA"
     },
     "10568800": {
       "title": "Intelligence Analyst, Global Security Intelligence ",
@@ -16767,12 +16809,6 @@
       "location": "Seattle, Washington, USA",
       "country_code": "USA"
     },
-    "10563961": {
-      "title": "Manager-Workflow, Customer Experience Metrics for Customer Servicce",
-      "url": "https://www.amazon.jobs/en/jobs/10563961/manager-workflow-customer-experience-metrics-for-customer-servicce",
-      "location": "Bogota, D.C., COL",
-      "country_code": "COL"
-    },
     "10520478": {
       "title": "Finance Manager, North American Customer Fulfillment",
       "url": "https://www.amazon.jobs/en/jobs/10520478/finance-manager-north-american-customer-fulfillment",
@@ -17319,12 +17355,6 @@
       "location": "Florence, Kentucky, USA",
       "country_code": "USA"
     },
-    "10453219": {
-      "title": "Business Analyst, Translation Services Operations",
-      "url": "https://www.amazon.jobs/en/jobs/10453219/business-analyst-translation-services-operations",
-      "location": "Barcelona, Catalonia, ESP",
-      "country_code": "ESP"
-    },
     "10447334": {
       "title": "Finance Manager, WW Operations IPAT Planning",
       "url": "https://www.amazon.jobs/en/jobs/10447334/finance-manager-ww-operations-ipat-planning",
@@ -17531,6 +17561,18 @@
     }
   },
   "Waters Corporation": {
+    "31011": {
+      "title": "Microcalorimetry Commercial Applications Specialist",
+      "url": "https://internationalcareers-waters.icims.com/jobs/31011/microcalorimetry-commercial-applications-specialist/job",
+      "location": "FR-78-Guyancourt | UK-Cheshire-Wilmslow | IT-Sesto San Giovanni (Milano) | UK-London",
+      "country_code": "Germany"
+    },
+    "30699": {
+      "title": "Director - Legal (Advanced Diagnostics, Material Sciences and Global Operations)",
+      "url": "https://internationalcareers-waters.icims.com/jobs/30699/director---legal-%28advanced-diagnostics%2c-material-sciences-and-global-operations%29/job",
+      "location": "UK-Cheshire-Wilmslow",
+      "country_code": "United Kingdom"
+    },
     "30691": {
       "title": "Application Chemist Intern",
       "url": "https://internationalcareers-waters.icims.com/jobs/30691/application-chemist-intern/job",
@@ -17550,8 +17592,8 @@
       "country_code": "China"
     },
     "30419": {
-      "title": "Sales Applications Support Analyst II",
-      "url": "https://internationalcareers-waters.icims.com/jobs/30419/sales-applications-support-analyst-ii/job",
+      "title": "Market Application Specialist II",
+      "url": "https://internationalcareers-waters.icims.com/jobs/30419/market-application-specialist-ii/job",
       "location": "SG-Singapore Science Park II",
       "country_code": "Singapore"
     },
@@ -17572,6 +17614,18 @@
       "url": "https://internationalcareers-waters.icims.com/jobs/30386/sr-bio-account-manager/job",
       "location": "IN-MH-Mumbai",
       "country_code": "India"
+    },
+    "30383": {
+      "title": "Principal Software Test Engineer",
+      "url": "https://internationalcareers-waters.icims.com/jobs/30383/principal-software-test-engineer/job",
+      "location": "UK-Cheshire-Wilmslow",
+      "country_code": "United Kingdom"
+    },
+    "30382": {
+      "title": "Senior Software Engineer",
+      "url": "https://internationalcareers-waters.icims.com/jobs/30382/senior-software-engineer/job",
+      "location": "UK-Cheshire-Wilmslow",
+      "country_code": "United Kingdom"
     },
     "30378": {
       "title": "Manager, Service Management Enablement",
@@ -17968,6 +18022,12 @@
       "url": "https://internationalcareers-waters.icims.com/jobs/29273/senior-product-marketing-manager-newborn-screening/job",
       "location": "US-MA-Milford",
       "country_code": "United States"
+    },
+    "29272": {
+      "title": "Production Manager \u2013 Reagents & IVD Operations",
+      "url": "https://internationalcareers-waters.icims.com/jobs/29272/production-manager-%e2%80%93-reagents-%26-ivd-operations/job",
+      "location": "IE-Wexford-Wexford",
+      "country_code": "Ireland"
     },
     "29271": {
       "title": "Principal Sales Applications Chemist",
@@ -31904,6 +31964,11 @@
     }
   },
   "Mayer Brown LLP": {
+    "6222": {
+      "title": "Senior Advisor: Appellate Services",
+      "url": "https://globalcareers-mayerbrown.icims.com/jobs/6222/senior-advisor%3a-appellate-services/job",
+      "location": "Hybrid"
+    },
     "6157": {
       "title": "Litigation Support Analyst",
       "url": "https://globalcareers-mayerbrown.icims.com/jobs/6157/litigation-support-analyst/job",
@@ -31938,6 +32003,11 @@
       "title": "Coordinator: Information Governance",
       "url": "https://globalcareers-mayerbrown.icims.com/jobs/6124/coordinator%3a-information-governance/job",
       "location": "Onsite"
+    },
+    "6123": {
+      "title": "Assistant Director of Lateral Partner Recruitment, EMEA and Asia",
+      "url": "https://globalcareers-mayerbrown.icims.com/jobs/6123/assistant-director-of-lateral-partner-recruitment%2c-emea-and-asia/job",
+      "location": "Hybrid"
     },
     "6062": {
       "title": "Senior Manager, Tax and Partnership Accounting",
@@ -33614,6 +33684,14 @@
       "title": "Senior Product Manager - Planning Solutions",
       "url": "https://americas-aptean.icims.com/jobs/7880/senior-product-manager---planning-solutions/job"
     },
+    "7787": {
+      "title": "AI Account Executive",
+      "url": "https://americas-aptean.icims.com/jobs/7787/ai-account-executive/job"
+    },
+    "7683": {
+      "title": "Senior Manager, AI Strategic Initiatives",
+      "url": "https://americas-aptean.icims.com/jobs/7683/senior-manager%2c-ai-strategic-initiatives/job"
+    },
     "7521": {
       "title": "Software Sales Open House | Meet the Team & Explore Sales Careers",
       "url": "https://americas-aptean.icims.com/jobs/7521/software-sales-open-house-%7c-meet-the-team-%26-explore-sales-careers/job"
@@ -34640,6 +34718,10 @@
       "title": "Office Support Administrator II",
       "url": "https://garverusa.com/careers/jobdescription/Administration/Texas/Fort%20Worth/Office%20Support%20Administrator%20II/?gnk=job&gni=8a78839ea1ccddec01a1e68b69314fc0&d=detail"
     },
+    "https://garverusa.com/careers/jobdescription/Aviation/Texas/Austin/Senior%20Aviation%20Planner/?gnk=job&gni=8a78839fa2397dff01a242495ad2510f&d=detail": {
+      "title": "Senior Aviation Planner",
+      "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Austin/Senior%20Aviation%20Planner/?gnk=job&gni=8a78839fa2397dff01a242495ad2510f&d=detail"
+    },
     "https://garverusa.com/careers/jobdescription/Aviation/Texas/Fort%20Worth/Aviation%20Senior%20Site%20Civil%20Project%20Manager/?gnk=job&gni=8a78859e9fd3bb25019ff1803894682c&d=detail": {
       "title": "Aviation Senior Site Civil Project Manager",
       "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Fort%20Worth/Aviation%20Senior%20Site%20Civil%20Project%20Manager/?gnk=job&gni=8a78859e9fd3bb25019ff1803894682c&d=detail"
@@ -34660,6 +34742,10 @@
       "title": "Aviation Site Civil Project Manager",
       "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Aviation%20Site%20Civil%20Project%20Manager/?gnk=job&gni=8a78859e9fd3bb25019ff19d77a87556&d=detail"
     },
+    "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Project%20Manager%20-%20Airlines/?gnk=job&gni=8a7885a89f19777f019f1ea9f13406b5&d=detail": {
+      "title": "Project Manager - Airlines",
+      "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Project%20Manager%20-%20Airlines/?gnk=job&gni=8a7885a89f19777f019f1ea9f13406b5&d=detail"
+    },
     "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Electrical%20Engineer%20%28Entry%20Level%29/?gnk=job&gni=8a7885a8a1f5f45301a22e20dbab2e49&d=detail": {
       "title": "Electrical Engineer (Entry Level)",
       "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Electrical%20Engineer%20%28Entry%20Level%29/?gnk=job&gni=8a7885a8a1f5f45301a22e20dbab2e49&d=detail"
@@ -34667,6 +34753,10 @@
     "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Electrical%20Engineer%20%281-5%29/?gnk=job&gni=8a78879e9fd3ba5c01a030af129d522e&d=detail": {
       "title": "Electrical Engineer (1-5)",
       "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Electrical%20Engineer%20%281-5%29/?gnk=job&gni=8a78879e9fd3ba5c01a030af129d522e&d=detail"
+    },
+    "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Senior%20Aviation%20Planner/?gnk=job&gni=8a7887a19de07068019e171ea4a62eaa&d=detail": {
+      "title": "Senior Aviation Planner",
+      "url": "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Senior%20Aviation%20Planner/?gnk=job&gni=8a7887a19de07068019e171ea4a62eaa&d=detail"
     },
     "https://garverusa.com/careers/jobdescription/Aviation/Texas/Frisco/Airport%20Business%20and%20Finance%20Planner%20-%20Capital%20Planning/?gnk=job&gni=8a7887a19eb34c3e019eccc68c583bb0&d=detail": {
       "title": "Airport Business and Finance Planner \u2013 Capital Planning",
@@ -42632,10 +42722,6 @@
       "title": "Clinical Strategy Associate Director",
       "url": "https://jobs.jobvite.com/webmd/job/oprpAfwz"
     },
-    "https://jobs.jobvite.com/webmd/job/oOvDAfwg": {
-      "title": "Data Analyst",
-      "url": "https://jobs.jobvite.com/webmd/job/oOvDAfwg"
-    },
     "https://jobs.jobvite.com/webmd/job/oGDPAfws": {
       "title": "Digital Content Manager",
       "url": "https://jobs.jobvite.com/webmd/job/oGDPAfws"
@@ -42756,6 +42842,36 @@
   "UBS": {},
   "CBRE": {},
   "Carnival Corporation": {
+    "13367": {
+      "title": "Engineer, Server and Storage",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/13367",
+      "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
+      "country_code": "GB"
+    },
+    "13914": {
+      "title": "Engineer, AI/ML",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/13914",
+      "location": "Miami, FL, United States",
+      "country_code": "US"
+    },
+    "14214": {
+      "title": "Technical Superintendent - Refits",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14214",
+      "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
+      "country_code": "GB"
+    },
+    "14422": {
+      "title": "Data Scientist, Global Gaming",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14422",
+      "location": "Miami, FL, United States",
+      "country_code": "US"
+    },
+    "14582": {
+      "title": "Global Customer Center Process & Tools Manager",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14582",
+      "location": "GENOVA, LIGURIA, Italy",
+      "country_code": "IT"
+    },
     "14392": {
       "title": "Intern, Corporate IT Sourcing",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14392",
@@ -42811,7 +42927,7 @@
       "country_code": "GB"
     },
     "13475": {
-      "title": "HR Change & Transformation Senior Advisor",
+      "title": "People Change Advisor",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/13475",
       "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
       "country_code": "GB"
@@ -42859,7 +42975,7 @@
       "country_code": "GB"
     },
     "14557": {
-      "title": "HR Operations Team Leader",
+      "title": "HR Administration, Team Leader",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14557",
       "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
       "country_code": "GB"
@@ -43062,12 +43178,6 @@
       "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
       "country_code": "GB"
     },
-    "14499": {
-      "title": "Senior Contact Centre Programme Manager",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14499",
-      "location": "SOUTHAMPTON, HAMPSHIRE, United Kingdom",
-      "country_code": "GB"
-    },
     "14523": {
       "title": "Manager, EGCS Asset (CCL)",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14523",
@@ -43134,39 +43244,9 @@
       "location": "Miami, FL, United States",
       "country_code": "US"
     },
-    "14324": {
-      "title": "Intern, Industrial Engineering (CCL)",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14324",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
-    "14390": {
-      "title": "Intern, Global Ethics and Compliance Training",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14390",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
     "14419": {
       "title": "Senior Director, Loyalty Operations (CCL)",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14419",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
-    "14510": {
-      "title": "Intern, Sales Strategy",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14510",
-      "location": "Seattle, WA, United States",
-      "country_code": "US"
-    },
-    "14513": {
-      "title": "Intern, Business Strategy & Performance Analytics",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14513",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
-    "14514": {
-      "title": "Intern, Ancillary Revenue AI & Data Automation",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14514",
       "location": "Miami, FL, United States",
       "country_code": "US"
     },
@@ -43620,12 +43700,6 @@
       "location": "Miami, FL, United States",
       "country_code": "US"
     },
-    "14108": {
-      "title": "Supervisor, Entertainment - Programming and Operations",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14108",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
     "14126": {
       "title": "IT Project and Delivery Manager \u2013 Payments Area",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14126",
@@ -43662,21 +43736,9 @@
       "location": "Miami, FL, United States",
       "country_code": "US"
     },
-    "14049": {
-      "title": "Coordinator, Global Gaming Casino Warehouse",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14049",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
     "14060": {
       "title": "Marine Security Manager",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14060",
-      "location": "Miami, FL, United States",
-      "country_code": "US"
-    },
-    "14073": {
-      "title": "Manager, Port Operations",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14073",
       "location": "Miami, FL, United States",
       "country_code": "US"
     },
@@ -43768,12 +43830,6 @@
       "title": "Senior DevOps Engineer",
       "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/13987",
       "location": "Seattle, WA, United States",
-      "country_code": "US"
-    },
-    "13989": {
-      "title": "Group Services Coordinator",
-      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/13989",
-      "location": "Fort Lauderdale, FL, United States",
       "country_code": "US"
     },
     "14024": {
@@ -51670,9 +51726,29 @@
     }
   },
   "Qualus": {
+    "6096": {
+      "title": "Project Manager - Transmission and Substation",
+      "url": "https://careers-qualus.icims.com/jobs/6096/project-manager---transmission-and-substation/job"
+    },
+    "6095": {
+      "title": "Project Controls Specialist",
+      "url": "https://careers-qualus.icims.com/jobs/6095/project-controls-specialist/job"
+    },
+    "6093": {
+      "title": "Senior Project Manager - Transmission Line",
+      "url": "https://careers-qualus.icims.com/jobs/6093/senior-project-manager---transmission-line/job"
+    },
     "6091": {
       "title": "Senior Manager, HR Operations",
       "url": "https://careers-qualus.icims.com/jobs/6091/senior-manager%2c-hr-operations/job"
+    },
+    "6090": {
+      "title": "Construction Manager (Night Shift)",
+      "url": "https://careers-qualus.icims.com/jobs/6090/construction-manager-%28night-shift%29/job"
+    },
+    "6089": {
+      "title": "Owner's Engineer",
+      "url": "https://careers-qualus.icims.com/jobs/6089/owner%27s-engineer/job"
     },
     "6083": {
       "title": "Project Manager - Utility Telecom",
@@ -52121,10 +52197,6 @@
     "5728": {
       "title": "Senior Engineer - Structural",
       "url": "https://careers-qualus.icims.com/jobs/5728/senior-engineer---structural/job"
-    },
-    "5722": {
-      "title": "Human Resources Intern",
-      "url": "https://careers-qualus.icims.com/jobs/5722/human-resources-intern/job"
     },
     "5709": {
       "title": "Project Manager",
@@ -52582,10 +52654,6 @@
       "title": "Lead Field Service Technician",
       "url": "https://careers-qualus.icims.com/jobs/4845/lead-field-service-technician/job"
     },
-    "4786": {
-      "title": "Electrical Designer",
-      "url": "https://careers-qualus.icims.com/jobs/4786/electrical-designer/job"
-    },
     "4779": {
       "title": "Senior Consultant - Transmission Planning",
       "url": "https://careers-qualus.icims.com/jobs/4779/senior-consultant---transmission-planning/job"
@@ -52696,6 +52764,22 @@
       "title": "Black Belt Business Process Consultant",
       "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Black-Belt-Business-Process-Consultant-TX-99999/1438033300/"
     },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-AWS-Cloud-Solutions%C2%A0Engineer-TX-99999/1456008900/": {
+      "title": "Senior AWS Cloud Solutions\u00a0Engineer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-AWS-Cloud-Solutions%C2%A0Engineer-TX-99999/1456008900/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Escalation-&-Resolution-Specialist-West-Sacramento%2C-CA-%28Hybrid%29-CA-99999/1456190000/": {
+      "title": "Lead Escalation & Resolution Specialist- West Sacramento, CA (Hybrid)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Lead-Escalation-&-Resolution-Specialist-West-Sacramento%2C-CA-%28Hybrid%29-CA-99999/1456190000/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Escalation-&-Resolution-Specialist-West-Sacramento%2C-CA-%28Hybrid%29-CA-99999/1456188600/": {
+      "title": "Escalation & Resolution Specialist- West Sacramento, CA (Hybrid)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Escalation-&-Resolution-Specialist-West-Sacramento%2C-CA-%28Hybrid%29-CA-99999/1456188600/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Manager%2C-Nurse-Reviewer-GA-99999/1455952500/": {
+      "title": "Manager, Nurse Reviewer",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Manager%2C-Nurse-Reviewer-GA-99999/1455952500/"
+    },
     "https://jobs.gainwelltechnologies.com/job/Tallahassee-Bilingual-Healthcare-Customer-Service-Representative-Tallahassee%2C-FL-%28Remote%29-FL-32301-5020/1447923100/": {
       "title": "Bilingual Healthcare Customer Service Representative - Tallahassee, FL (Remote)",
       "url": "https://jobs.gainwelltechnologies.com/job/Tallahassee-Bilingual-Healthcare-Customer-Service-Representative-Tallahassee%2C-FL-%28Remote%29-FL-32301-5020/1447923100/"
@@ -52704,9 +52788,25 @@
       "title": "Medical Claims Resolution Analyst - Remote US",
       "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Medical-Claims-Resolution-Analyst-Remote-US-MT-99999/1399526100/"
     },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Call-Center-Representative-%28US%29-TX-99999/1439448700/": {
+      "title": "Remote Call Center Representative (US)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Call-Center-Representative-%28US%29-TX-99999/1439448700/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Healthcare-Customer-Service-Representative-Topeka%2C-KS-KS-99999/1447892300/": {
+      "title": "Remote Healthcare Customer Service Representative - Topeka, KS",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Healthcare-Customer-Service-Representative-Topeka%2C-KS-KS-99999/1447892300/"
+    },
     "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Medicaid-Business-Analyst-%28Configuration-&-Policy%29-TX-99999/1437308200/": {
       "title": "Senior Medicaid Business Analyst (Configuration & Policy)",
       "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Medicaid-Business-Analyst-%28Configuration-&-Policy%29-TX-99999/1437308200/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Tax-Director-IL-99999/1447809600/": {
+      "title": "Tax Director",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Tax-Director-IL-99999/1447809600/"
+    },
+    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Professional-Data-Analyst-%28Hybrid-Columbus%2C-OH%29-OH-99999/1447809500/": {
+      "title": "Senior Professional Data Analyst - (Hybrid - Columbus, OH)",
+      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Professional-Data-Analyst-%28Hybrid-Columbus%2C-OH%29-OH-99999/1447809500/"
     },
     "https://jobs.gainwelltechnologies.com/job/Any-city-Provider-Enrollment-Analyst-AR-%28Remote%29-AR-99999/1447747100/": {
       "title": "Provider Enrollment Analyst - AR (Remote)",
@@ -52715,38 +52815,6 @@
     "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Member-Workflow-Data-Specialist-Oklahoma-City%2C-OK-%28On-Site%29-OK-73107-2411/1437974000/": {
       "title": "Member Workflow Data Specialist - Oklahoma City, OK (On-Site)",
       "url": "https://jobs.gainwelltechnologies.com/job/Oklahoma-City-Member-Workflow-Data-Specialist-Oklahoma-City%2C-OK-%28On-Site%29-OK-73107-2411/1437974000/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Call-Center-Representative-%28US%29-TX-99999/1439448700/": {
-      "title": "Remote Call Center Representative (US)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Call-Center-Representative-%28US%29-TX-99999/1439448700/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Professional-Data-Analyst-%28Hybrid-Columbus%2C-OH%29-OH-99999/1447809500/": {
-      "title": "Senior Professional Data Analyst - (Hybrid - Columbus, OH)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Professional-Data-Analyst-%28Hybrid-Columbus%2C-OH%29-OH-99999/1447809500/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Tax-Director-FL-99999/1447809600/": {
-      "title": "Tax Director",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Tax-Director-FL-99999/1447809600/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Healthcare-Customer-Service-Representative-Topeka%2C-KS-KS-99999/1447892300/": {
-      "title": "Remote Healthcare Customer Service Representative - Topeka, KS",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Remote-Healthcare-Customer-Service-Representative-Topeka%2C-KS-KS-99999/1447892300/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Warwick-Provider-Enrollment-Specialist-Hybrid-Warwick%2C-RI-RI-02886-1782/1455805700/": {
-      "title": "Provider Enrollment Specialist Hybrid Warwick, RI",
-      "url": "https://jobs.gainwelltechnologies.com/job/Warwick-Provider-Enrollment-Specialist-Hybrid-Warwick%2C-RI-RI-02886-1782/1455805700/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-TX-99999/1455811500/": {
-      "title": "Early Career Business Analyst",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-TX-99999/1455811500/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Claims%2C-Application-Designer-%28Montgomery%2C-AL%29-GA-99999/1455698300/": {
-      "title": "Healthcare Claims, Application Designer (Montgomery, AL)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Claims%2C-Application-Designer-%28Montgomery%2C-AL%29-GA-99999/1455698300/"
-    },
-    "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Claims%2C-Application-Designer-%28Montgomery%2C-AL%29-AL-99999/1455699400/": {
-      "title": "Healthcare Claims, Application Designer (Montgomery, AL)",
-      "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Healthcare-Claims%2C-Application-Designer-%28Montgomery%2C-AL%29-AL-99999/1455699400/"
     }
   },
   "Happen Bank": {
@@ -58814,41 +58882,53 @@
     }
   },
   "Capital One": {
-    "https://www.capitalonecareers.com/job/bengaluru/manager-associate-services/1732/104158626800": {
-      "title": "10415862680012/04/2026Manager, Associate ServicesBengaluru, Karnataka",
-      "url": "https://www.capitalonecareers.com/job/bengaluru/manager-associate-services/1732/104158626800"
+    "https://www.capitalonecareers.com/job/mclean/sr-manager-full-stack-engineer-pl/1732/104194077920": {
+      "title": "10419407792012/04/2026Sr. Manager, Full-stack Engineer (PL)McLean, VA",
+      "url": "https://www.capitalonecareers.com/job/mclean/sr-manager-full-stack-engineer-pl/1732/104194077920"
     },
-    "https://www.capitalonecareers.com/job/richmond/principal-process-manager-affiliate-operations/1732/104148777104": {
-      "title": "10414877710412/03/2026Principal Process Manager - Affiliate OperationsRichmond, VA",
-      "url": "https://www.capitalonecareers.com/job/richmond/principal-process-manager-affiliate-operations/1732/104148777104"
+    "https://www.capitalonecareers.com/job/richmond/sr-manager-financial-analysis/1732/104190638032": {
+      "title": "10419063803212/04/2026Sr. Manager, Financial AnalysisRichmond, VA",
+      "url": "https://www.capitalonecareers.com/job/richmond/sr-manager-financial-analysis/1732/104190638032"
     },
-    "https://www.capitalonecareers.com/job/new-york/staff-engineer-developer-insights-and-ai-telemetry/1732/101362213888": {
-      "title": "10136221388812/03/2026Staff Engineer -Developer Insights & AI TelemetryNew York, NY",
-      "url": "https://www.capitalonecareers.com/job/new-york/staff-engineer-developer-insights-and-ai-telemetry/1732/101362213888"
+    "https://www.capitalonecareers.com/job/mclean/sr-administrative-assistant-hr/1732/101102399328": {
+      "title": "10110239932811/20/2026Sr. Administrative Assistant- HRMcLean, VA",
+      "url": "https://www.capitalonecareers.com/job/mclean/sr-administrative-assistant-hr/1732/101102399328"
     },
-    "https://www.capitalonecareers.com/job/mclean/sr-administrative-assistant-small-business-bank/1732/104145017952": {
-      "title": "10414501795212/03/2026Sr. Administrative Assistant - Small Business BankMcLean, VA",
-      "url": "https://www.capitalonecareers.com/job/mclean/sr-administrative-assistant-small-business-bank/1732/104145017952"
+    "https://www.capitalonecareers.com/job/mclean/sr-manager-strategic-card-partnerships-marketing-and-business-development/1732/104190637744": {
+      "title": "10419063774412/04/2026Sr Manager, Strategic Card Partnerships Marketing and Business DevelopmentMcLean, VA",
+      "url": "https://www.capitalonecareers.com/job/mclean/sr-manager-strategic-card-partnerships-marketing-and-business-development/1732/104190637744"
     },
-    "https://www.capitalonecareers.com/job/mclean/principal-fp-and-a-analyst-product-and-tech/1732/103214378384": {
-      "title": "10321437838411/12/2026Principal FP&A Analyst, Product & TechMcLean, VA",
-      "url": "https://www.capitalonecareers.com/job/mclean/principal-fp-and-a-analyst-product-and-tech/1732/103214378384"
+    "https://www.capitalonecareers.com/job/houston/principal-associate-process-management-pulse-client-certification-analyst-hybrid/1732/104190637664": {
+      "title": "10419063766412/04/2026Principal Associate, Process Management: PULSE | Client Certification Analyst (Hybrid)Houston, TX",
+      "url": "https://www.capitalonecareers.com/job/houston/principal-associate-process-management-pulse-client-certification-analyst-hybrid/1732/104190637664"
     },
-    "https://www.capitalonecareers.com/job/mclean/sr-manager-of-web-and-content-strategy/1732/104145017920": {
-      "title": "10414501792012/03/2026Sr. Manager of Web & Content StrategyMcLean, VA",
-      "url": "https://www.capitalonecareers.com/job/mclean/sr-manager-of-web-and-content-strategy/1732/104145017920"
+    "https://www.capitalonecareers.com/job/houston/principal-associate-process-manager-pulse-test-optimization-associate-hybrid/1732/104190637568": {
+      "title": "10419063756812/04/2026Principal Associate, Process Manager: PULSE | Test Optimization Associate (Hybrid)Houston, TX",
+      "url": "https://www.capitalonecareers.com/job/houston/principal-associate-process-manager-pulse-test-optimization-associate-hybrid/1732/104190637568"
     },
-    "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4-aws-java-python-go/1732/104145017904": {
-      "title": "10414501790412/03/2026Full Stack Engineer 4 (AWS, Java, Python, Go)Richmond, VA",
-      "url": "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4-aws-java-python-go/1732/104145017904"
+    "https://www.capitalonecareers.com/job/houston/manager-process-manager-pulse-client-certification-manager-hybrid/1732/104190637488": {
+      "title": "10419063748812/04/2026Manager, Process Manager: PULSE | Client Certification Manager (Hybrid)Houston, TX",
+      "url": "https://www.capitalonecareers.com/job/houston/manager-process-manager-pulse-client-certification-manager-hybrid/1732/104190637488"
     },
-    "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-react-typescript-aws/1732/100994301040": {
-      "title": "10099430104009/22/2026Full-stack Engineer 4 (React, TypeScript, AWS)McLean, VA",
-      "url": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-react-typescript-aws/1732/100994301040"
+    "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4-full-stack-engineer-4-angular-react-ai-tools/1732/104190637328": {
+      "title": "10419063732812/04/2026Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)Richmond, VA",
+      "url": "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4-full-stack-engineer-4-angular-react-ai-tools/1732/104190637328"
     },
-    "https://www.capitalonecareers.com/job/plano/full-stack-software-engineer-5-data-insights-platform-global-payment-network/1732/102815326304": {
-      "title": "10281532630411/03/2026Full-stack Software Engineer 5, Data Insights Platform (Global Payment Network)Plano, TX",
-      "url": "https://www.capitalonecareers.com/job/plano/full-stack-software-engineer-5-data-insights-platform-global-payment-network/1732/102815326304"
+    "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4/1732/103475647824": {
+      "title": "10347564782411/18/2026Full-stack Engineer 4McLean, VA",
+      "url": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4/1732/103475647824"
+    },
+    "https://www.capitalonecareers.com/job/houston/manager-process-manager-pulse-fee-billing-and-switch-regression-manager-hybrid/1732/104190637200": {
+      "title": "10419063720012/04/2026Manager, Process Manager: PULSE | Fee Billing & Switch Regression Manager (Hybrid)Houston, TX",
+      "url": "https://www.capitalonecareers.com/job/houston/manager-process-manager-pulse-fee-billing-and-switch-regression-manager-hybrid/1732/104190637200"
+    },
+    "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4/1732/103737448560": {
+      "title": "10373744856011/24/2026Full Stack Engineer 4Richmond, VA",
+      "url": "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4/1732/103737448560"
+    },
+    "https://www.capitalonecareers.com/job/new-york/full-stack-engineer-4/1732/102575146672": {
+      "title": "10257514667210/28/2026Full Stack Engineer 4New York, NY",
+      "url": "https://www.capitalonecareers.com/job/new-york/full-stack-engineer-4/1732/102575146672"
     }
   },
   "BMO": {
@@ -63979,45 +64059,33 @@
     }
   },
   "Deloitte": {
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Insider-Risk-Engineer/377308": {
-      "title": "Insider Risk Engineer",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Insider-Risk-Engineer/377308"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Consultant-AI-Tool-Adoption-Strategy-Growth-and-Transformation/377441": {
+      "title": "Project - Consultant, AI Tool Adoption Strategy, Growth, and Transformation",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Project-Consultant-AI-Tool-Adoption-Strategy-Growth-and-Transformation/377441"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Senior-Consultant-Oracle-HCM-Technical-Integrations/377306": {
-      "title": "Delivery Senior Consultant, Oracle HCM Technical Integrations",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Senior-Consultant-Oracle-HCM-Technical-Integrations/377306"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-SAP-BRIM-CC/377431": {
+      "title": "Senior Consultant \u2013 SAP BRIM CC",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-SAP-BRIM-CC/377431"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/PPBE-and-Analytics-Lead/377302": {
-      "title": "PPBE and Analytics Lead",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/PPBE-and-Analytics-Lead/377302"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-SAP-BRIM-CM/377423": {
+      "title": "Senior Consultant \u2013 SAP BRIM CM",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-SAP-BRIM-CM/377423"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Data-Scientist-Engineer-SFL-Scientific/377298": {
-      "title": "Senior Data Scientist Engineer \u2013 SFL Scientific",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Data-Scientist-Engineer-SFL-Scientific/377298"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Deputy-Program-Manager-DPM-TS-SCI-CPA-Required/377420": {
+      "title": "Deputy Program Manager (DPM) TS SCI & CPA Required",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Deputy-Program-Manager-DPM-TS-SCI-CPA-Required/377420"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Databrick-Developer-Associate-Delivery-Vice-President-AI-and-Analytics-Technical-Solutions/377296": {
-      "title": "Lead Databrick Developer - Associate Delivery Vice President, AI and Analytics Technical Solutions",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-Databrick-Developer-Associate-Delivery-Vice-President-AI-and-Analytics-Technical-Solutions/377296"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Engineer-II-Data-and-Business-Analyst/377414": {
+      "title": "Analytics and Insights Engineer II, Data and Business Analyst",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Analytics-and-Insights-Engineer-II-Data-and-Business-Analyst/377414"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Care-Business-Analyst-Human-Service-Transformation/377272": {
-      "title": "Child Care Business Analyst -  Human Service Transformation",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Child-Care-Business-Analyst-Human-Service-Transformation/377272"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Performance-Cost-Improvement-Senior-Manager/377402": {
+      "title": "Performance & Cost Improvement Senior Manager",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Performance-Cost-Improvement-Senior-Manager/377402"
     },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Strategy-Growth-and-Transformation/377267": {
-      "title": "Senior Consultant, Strategy, Growth, and Transformation",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Strategy-Growth-and-Transformation/377267"
-    },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-Software-Engineering-Solutions/377254": {
-      "title": "Delivery Consultant, Software Engineering Solutions",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Consultant-Software-Engineering-Solutions/377254"
-    },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Solutions-Engineer-II/377248": {
-      "title": "Lead AI and Data Solutions Engineer II",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Lead-AI-and-Data-Solutions-Engineer-II/377248"
-    },
-    "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Senior-Consultant-Configuration-and-Integration-Solutions/377243": {
-      "title": "Delivery Senior Consultant, Configuration and Integration Solutions",
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Delivery-Senior-Consultant-Configuration-and-Integration-Solutions/377243"
+    "https://apply.deloitte.com/en_US/careers/JobDetail/Full-Stack-Developer-AWS-AI/377386": {
+      "title": "Full Stack Developer - AWS/AI",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Full-Stack-Developer-AWS-AI/377386"
     }
   },
   "OpenX": {
@@ -64057,19 +64125,19 @@
       "location": "Krakow"
     },
     "3c7e46a3-a448-4c28-8775-343445261ad8": {
-      "title": "Senior Software Engineer III (Python/Java)",
+      "title": "Senior Software Engineer III (Python)",
       "url": "https://jobs.lever.co/openx/3c7e46a3-a448-4c28-8775-343445261ad8",
       "location": "Krakow"
+    },
+    "3cb42bc6-5f1e-4b24-bf0f-ceffd1aef836": {
+      "title": "Sr Account Manager",
+      "url": "https://jobs.lever.co/openx/3cb42bc6-5f1e-4b24-bf0f-ceffd1aef836",
+      "location": "US - Remote"
     },
     "1a228f14-18f5-4855-a5ea-2fc45a27118b": {
       "title": "Sr Account Manager (Temporary)",
       "url": "https://jobs.lever.co/openx/1a228f14-18f5-4855-a5ea-2fc45a27118b",
       "location": "US - Remote"
-    },
-    "ec872b90-0ae6-4550-9137-e602dff0bc74": {
-      "title": "Sr Director, DSP Partnerships & Growth",
-      "url": "https://jobs.lever.co/openx/ec872b90-0ae6-4550-9137-e602dff0bc74",
-      "location": "New York, NY"
     },
     "5afe3c17-8a8b-4b9e-a782-c7554b19d15d": {
       "title": "SVP, Global Buyer Development",
@@ -64078,41 +64146,37 @@
     }
   },
   "AbbVibe": {
-    "https://careers.abbvie.com/en/job/facilities-and-utilities-engineer-in-cork-co-jid-36654": {
-      "title": "Facilities & Utilities Engineer",
-      "url": "https://careers.abbvie.com/en/job/facilities-and-utilities-engineer-in-cork-co-jid-36654"
+    "https://careers.abbvie.com/en/job/associate-director-project-engineering-east-region-in-worcester-ma-jid-36074": {
+      "title": "Associate Director, Project Engineering - East Region",
+      "url": "https://careers.abbvie.com/en/job/associate-director-project-engineering-east-region-in-worcester-ma-jid-36074"
     },
-    "https://careers.abbvie.com/en/job/study-project-manager-ii-oncology-in-madrid-md-jid-36605": {
-      "title": "Study Project Manager II - Oncology",
-      "url": "https://careers.abbvie.com/en/job/study-project-manager-ii-oncology-in-madrid-md-jid-36605"
+    "https://careers.abbvie.com/en/job/senior-director-nonclinical-safety-and-portfolio-strategy-in-north-chicago-il-jid-36270": {
+      "title": "Senior Director, Nonclinical Safety and Portfolio Strategy",
+      "url": "https://careers.abbvie.com/en/job/senior-director-nonclinical-safety-and-portfolio-strategy-in-north-chicago-il-jid-36270"
     },
-    "https://careers.abbvie.com/en/job/associate-front-end-software-engineer-ii-in-north-chicago-il-jid-36650": {
-      "title": "Associate Front-End Software Engineer II",
-      "url": "https://careers.abbvie.com/en/job/associate-front-end-software-engineer-ii-in-north-chicago-il-jid-36650"
+    "https://careers.abbvie.com/en/job/account-specialist-spasticity-and-movement-disorder-pittsburgh-south-pa-in-pittsburgh-pa-jid-36705": {
+      "title": "Account Specialist, Spasticity & Movement Disorder - Pittsburgh South, PA",
+      "url": "https://careers.abbvie.com/en/job/account-specialist-spasticity-and-movement-disorder-pittsburgh-south-pa-in-pittsburgh-pa-jid-36705"
     },
-    "https://careers.abbvie.com/en/job/associate-data-engineer-i-in-mettawa-il-jid-36649": {
-      "title": "Associate Data Engineer I",
-      "url": "https://careers.abbvie.com/en/job/associate-data-engineer-i-in-mettawa-il-jid-36649"
+    "https://careers.abbvie.com/en/job/district-manager-urology-oncology-and-gynecology-in-atlanta-ga-jid-36704": {
+      "title": "District Manager, Urology, Oncology & Gynecology",
+      "url": "https://careers.abbvie.com/en/job/district-manager-urology-oncology-and-gynecology-in-atlanta-ga-jid-36704"
     },
-    "https://careers.abbvie.com/en/job/associate-full-stack-software-engineer-ii-in-mettawa-il-jid-36648": {
-      "title": "Associate Full-Stack Software Engineer II",
-      "url": "https://careers.abbvie.com/en/job/associate-full-stack-software-engineer-ii-in-mettawa-il-jid-36648"
+    "https://careers.abbvie.com/en/job/associate-director-aps-platform-operations-in-mettawa-il-jid-36703": {
+      "title": "Associate Director, APS Platform Operations",
+      "url": "https://careers.abbvie.com/en/job/associate-director-aps-platform-operations-in-mettawa-il-jid-36703"
     },
-    "https://careers.abbvie.com/en/job/associate-data-engineer-ii-in-mettawa-il-jid-36647": {
-      "title": "Associate Data Engineer II",
-      "url": "https://careers.abbvie.com/en/job/associate-data-engineer-ii-in-mettawa-il-jid-36647"
+    "https://careers.abbvie.com/en/job/strategic-account-manager-louisiana-and-mississippi-in-baton-rouge-la-jid-34923": {
+      "title": "Strategic Account Manager - Louisiana and Mississippi",
+      "url": "https://careers.abbvie.com/en/job/strategic-account-manager-louisiana-and-mississippi-in-baton-rouge-la-jid-34923"
     },
-    "https://careers.abbvie.com/en/job/finance-lead-systems-governance-and-administration-in-newark-nj-jid-36307": {
-      "title": "Finance Lead, Systems Governance & Administration",
-      "url": "https://careers.abbvie.com/en/job/finance-lead-systems-governance-and-administration-in-newark-nj-jid-36307"
+    "https://careers.abbvie.com/en/job/oncology-therapeutic-specialist-ontario-west-and-mb-sk-in-toronto-on-jid-35391": {
+      "title": "Oncology, Therapeutic Specialist (Ontario West & MB/SK)",
+      "url": "https://careers.abbvie.com/en/job/oncology-therapeutic-specialist-ontario-west-and-mb-sk-in-toronto-on-jid-35391"
     },
-    "https://careers.abbvie.com/en/job/solutions-specialist-ii-in-north-chicago-il-jid-36165": {
-      "title": "Solutions Specialist II",
-      "url": "https://careers.abbvie.com/en/job/solutions-specialist-ii-in-north-chicago-il-jid-36165"
-    },
-    "https://careers.abbvie.com/en/job/engineer-automation-in-north-chicago-il-jid-36646": {
-      "title": "Engineer, Automation",
-      "url": "https://careers.abbvie.com/en/job/engineer-automation-in-north-chicago-il-jid-36646"
+    "https://careers.abbvie.com/en/job/principal-ai-engineer-ii-in-north-chicago-il-jid-32252": {
+      "title": "Principal AI Engineer II",
+      "url": "https://careers.abbvie.com/en/job/principal-ai-engineer-ii-in-north-chicago-il-jid-32252"
     }
   },
   "HPE": {
@@ -95079,6 +95143,14 @@
       "title": "Business Continuity Plan Coordinator - Midvale, UT",
       "url": "https://careers.zionsbancorp.com/jobs/business-continuity-plan-coordinator-midvale-ut-29134"
     },
+    "https://careers.zionsbancorp.com/jobs/marketing-insights-and-analytics-manager-az-ca-co-nv-or-tx-wa-or-ut-29330": {
+      "title": "Marketing Insights and Analytics Manager--AZ, CA, CO, NV, OR, TX, WA, or UT",
+      "url": "https://careers.zionsbancorp.com/jobs/marketing-insights-and-analytics-manager-az-ca-co-nv-or-tx-wa-or-ut-29330"
+    },
+    "https://careers.zionsbancorp.com/jobs/financial-analyst-%E2%80%93-investor-relations-corporate-finance-salt-lake-city-29328": {
+      "title": "Financial Analyst \u2013 Investor Relations & Corporate Finance - Salt Lake City",
+      "url": "https://careers.zionsbancorp.com/jobs/financial-analyst-%E2%80%93-investor-relations-corporate-finance-salt-lake-city-29328"
+    },
     "https://careers.zionsbancorp.com/jobs/international-banking-relationship-manager-international-banker-houston-tx-spanish-preferred-29317": {
       "title": "International Banking Relationship Manager (International Banker) Houston, TX | Spanish Preferred",
       "url": "https://careers.zionsbancorp.com/jobs/international-banking-relationship-manager-international-banker-houston-tx-spanish-preferred-29317"
@@ -95102,14 +95174,6 @@
     "https://careers.zionsbancorp.com/jobs/centralized-wealth-advisor-salt-lake-city-ut-29302": {
       "title": "Centralized Wealth Advisor - Salt Lake City, UT",
       "url": "https://careers.zionsbancorp.com/jobs/centralized-wealth-advisor-salt-lake-city-ut-29302"
-    },
-    "https://careers.zionsbancorp.com/jobs/loan-specialist-midvale-ut-in-office-29297": {
-      "title": "Loan Specialist - Midvale, UT (In Office)",
-      "url": "https://careers.zionsbancorp.com/jobs/loan-specialist-midvale-ut-in-office-29297"
-    },
-    "https://careers.zionsbancorp.com/jobs/senior-college-recruiter-university-relations-consultant-houstontx-29296": {
-      "title": "Senior College Recruiter & University Relations Consultant - Houston,TX",
-      "url": "https://careers.zionsbancorp.com/jobs/senior-college-recruiter-university-relations-consultant-houstontx-29296"
     }
   },
   "Northern Trust": {
