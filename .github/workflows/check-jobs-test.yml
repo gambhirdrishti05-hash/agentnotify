@@ -1,0 +1,35 @@
+name: Test job check
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run job check
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python check_jobs.py
+
+      - name: Commit updated state
+        run: |
+          git config user.name "job-alert-bot-test"
+          git config user.email "actions@github.com"
+          git add seen_jobs.json run_state.json
+          git diff --quiet --cached || git commit -m "Test run: update seen jobs"
+          git push
