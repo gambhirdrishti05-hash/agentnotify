@@ -34,10 +34,21 @@ from urllib.parse import (urlparse, parse_qs, urlencode, urlunparse,
 import requests
 from bs4 import BeautifulSoup
 
+try:
+    from sponsorship_filter import classify_sponsorship
+except ImportError:
+    classify_sponsorship = None
+
+try:
+    from rank_jobs import rank_posting
+except ImportError:
+    rank_posting = None
+
 COMPANIES_FILE = "companies.json"
 SEEN_FILE = "seen_jobs.json"
 FILTERS_FILE = "filters.json"
 STATE_FILE = "run_state.json"
+PROFILE_FILE = "profile.json"
 
 # Ceiling on Telegram messages per run. A company changing its URL, or a
 # fetcher that starts seeing postings it previously truncated, can turn a
@@ -128,6 +139,31 @@ JUNK_TITLES = {
     "university & early career", "experienced professionals",
     "our satellite locations", "working at",
 }
+
+# Response markers that indicate a Cloudflare/bot-challenge page rather than
+# a plain WAF 403 or a real error page. Distinguishes "send better headers"
+# (fixable) from "needs a real browser" (not fixable by this bot at all).
+_JS_CHALLENGE_MARKERS = (
+    "checking your browser", "cf-mitigated", "cf-chl", "just a moment",
+    "enable javascript and cookies", "challenge-platform",
+)
+
+
+def _diagnose_blocked_response(name, resp):
+    """Log why a 403/503 happened, so a blocked company doesn't just look
+    like a silent failure in the Actions log. Mirrors the existing Avature
+    DIAG pattern below, generalized to any fetcher."""
+    body_sample = (resp.text or "")[:2000].lower()
+    is_challenge = any(m in body_sample for m in _JS_CHALLENGE_MARKERS)
+    if is_challenge:
+        print(f"  [BLOCKED] {name}: HTTP {resp.status_code} is a JS/Cloudflare "
+              f"challenge page, not a plain WAF rule — browser headers alone "
+              f"cannot pass this; it needs a real browser (Playwright) or "
+              f"should be dropped from companies.json", file=sys.stderr)
+    else:
+        print(f"  [BLOCKED] {name}: HTTP {resp.status_code}, no challenge "
+              f"markers found — may be a header/UA check worth tuning "
+              f"(server: {resp.headers.get('Server', '?')})", file=sys.stderr)
 
 
 def _request(method, url, **kwargs):
@@ -685,6 +721,8 @@ def fetch_icims(base_url, original_url, max_pages=40):
     for page in range(max_pages):
         url = with_params(original_url, ss=1, in_iframe=1, pr=page)
         r = http_get(url, headers=HEADERS, timeout=20)
+        if r.status_code in (403, 503):
+            _diagnose_blocked_response(original_url, r)
         r.raise_for_status()
         soup = BeautifulSoup(r.text, "html.parser")
 
@@ -1022,6 +1060,8 @@ def fetch_generic(url):
     Now with much stricter filtering to reduce junk alerts.
     """
     r = http_get(url, headers=HEADERS, timeout=20)
+    if r.status_code in (403, 503):
+        _diagnose_blocked_response(url, r)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     jobs = {}
@@ -1217,6 +1257,72 @@ def interleave_by_company(pending):
     return out
 
 
+# ═══════════════════════════════════════════════════════════════
+# Sponsorship gate + optional ranking, applied only to postings that
+# are actually about to be alerted (bounded set, not every job scraped)
+# ═══════════════════════════════════════════════════════════════
+
+def fetch_posting_text(url, max_chars=8000):
+    """Plain text of a single job posting page, for the sponsorship/
+    ranking checks below. Reuses the same paced http_get as everything
+    else, so this doesn't add an unthrottled burst of requests."""
+    r = http_get(url, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    for tag in soup(["script", "style", "noscript", "svg", "template"]):
+        tag.decompose()
+    text = soup.get_text("\n", strip=True)
+    return text[:max_chars]
+
+
+def screen_pending(pending):
+    """
+    Run the sponsorship gate (and ranking, if configured) on postings
+    that are about to be alerted. Returns (keep, dropped_sponsorship).
+
+    Only touches `pending` (already capped at MAX_ALERTS_PER_RUN-ish
+    size by the caller) — not every job in seen_jobs.json — so this adds
+    at most one extra request per *new* posting per run, not per company.
+    Failures here (site blocks the posting-page fetch, Gemini call
+    errors, etc.) fail open: the posting still gets alerted without a
+    score rather than silently vanishing, and the reason is logged.
+    """
+    if classify_sponsorship is None:
+        return pending, []
+
+    profile = load_json(PROFILE_FILE, None)
+    kept, dropped = [], []
+    for name, job_id, job in pending:
+        try:
+            text = fetch_posting_text(job["url"])
+        except Exception as e:
+            print(f"  [SCREEN] {name} - {job['title']}: couldn't fetch "
+                  f"posting text ({e}) — alerting without a sponsorship/"
+                  f"fit check", file=sys.stderr)
+            kept.append((name, job_id, job))
+            continue
+
+        verdict, note = classify_sponsorship(text)
+        job["sponsorship_verdict"] = verdict
+        if note:
+            job["sponsorship_note"] = note
+        if verdict == "FAIL":
+            print(f"  [SPONSORSHIP FAIL] {name} - {job['title']}: {note}")
+            dropped.append((name, job_id, job))
+            continue
+
+        if rank_posting is not None and profile is not None:
+            try:
+                result = rank_posting(text, profile)
+                job["rank"] = result
+            except Exception as e:
+                print(f"  [RANK] {name} - {job['title']}: ranking failed "
+                      f"({e}) — alerting without a score", file=sys.stderr)
+
+        kept.append((name, job_id, job))
+    return kept, dropped
+
+
 def main():
     companies = load_json(COMPANIES_FILE, [])
     seen = load_json(SEEN_FILE, {})
@@ -1320,6 +1426,15 @@ def main():
     for name, job_id, _job in deferred:
         seen.get(name, {}).pop(job_id, None)
 
+    # Sponsorship gate (+ optional ranking) runs only on the bounded
+    # to_send list, not on every scraped posting. A sponsorship FAIL is
+    # un-seen the same way a deferred posting is, so it's never silently
+    # marked as "already alerted" -- it just won't come back as "new"
+    # next run either, since current_jobs already recorded it as seen
+    # above. That's intentional: a hard sponsorship fail doesn't need
+    # re-alerting once it's been screened out.
+    to_send, sponsorship_dropped = screen_pending(to_send)
+
     save_json(SEEN_FILE, seen)
     now = time.time()
     for name in checked:
@@ -1330,7 +1445,22 @@ def main():
 
     for name, _job_id, job in to_send:
         where = f"\n📍 {job['location']}" if job.get("location") else ""
-        send_telegram(f"🆕 <b>{name}</b>\n{job['title']}{where}\n{job['url']}")
+        extra = ""
+        if job.get("sponsorship_verdict") == "FLAG":
+            extra += "\n🟡 sponsorship/visa status not mentioned — check before applying"
+        if job.get("rank"):
+            r = job["rank"]
+            if r.get("overall_score") is not None:
+                extra += f"\n📊 Fit: {r['overall_score']}/100 ({r['verdict']})"
+        send_telegram(f"🆕 <b>{name}</b>\n{job['title']}{where}{extra}\n{job['url']}")
+
+    if sponsorship_dropped:
+        lines = "\n".join(
+            f"• {n}: {j['title']} — {j.get('sponsorship_note', '')[:80]}"
+            for n, _id, j in sponsorship_dropped[:20]
+        )
+        print(f"\n{len(sponsorship_dropped)} posting(s) dropped on sponsorship gate "
+              f"(not alerted):\n{lines}")
 
     if deferred:
         by_company = {}
@@ -1367,6 +1497,7 @@ def main():
 
     print(f"\nDone. {len(pending)} new posting(s) found, "
           f"{len(to_send)} sent, {len(deferred)} queued, "
+          f"{len(sponsorship_dropped)} dropped on sponsorship, "
           f"{len(rebaselined)} board(s) re-baselined, "
           f"{len(failed)} company(s) failed.")
 
